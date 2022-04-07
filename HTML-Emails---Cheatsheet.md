@@ -1,0 +1,11 @@
+https://www.youtube.com/watch?v=ZSSqsEVsChc
+https://workspace.google.com/marketplace/app/mail_merge_with_attachments/223404411203
+https://blog.hubspot.com/marketing/html-email
+https://www.youtube.com/watch?v=ZSSqsEVsChc
+https://email.uplers.com/blog/step-step-guide-create-html-email/
+https://templates.mailchimp.com/getting-started/html-email-basics/
+https://www.youtube.com/watch?v=vsQmiTe_GLQ
+https://www.canva.com/newsletters/templates/email/
+https://www.youtube.com/watch?v=_G5OuTmuU0Q
+https://www.campaignmonitor.com/dev-resources/guides/coding-html-emails/
+https://webdesign.tutsplus.com/articles/build-an-html-email-template-from-scratch--webdesign-12770
