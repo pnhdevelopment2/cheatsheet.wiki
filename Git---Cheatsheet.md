@@ -2,25 +2,14 @@
 
 ## Creating a repository
 
-Creating a branch
--- merge it
-ou can use branches to experiment and make edits before committing them to main.
+## Creating a branch
 
-
-
-Have you ever saved different versions of a file? Something like:
-
-story.txt
-story-edit.txt
-story-edit-reviewed.txt
 Branches accomplish similar goals in GitHub repositories.
-
-==> Try git with a pretend book
+Merging a branch
 
 Making and committing changes
 
-
-Opening a pull request
+## Pull requests
 
 
 When you open a pull request, you're proposing your changes and requesting that someone review and pull in your contribution and merge them into their branch. Pull requests show diffs, or differences, of the content from both branches. The changes, additions, and subtractions are shown in different colors.
@@ -97,26 +86,27 @@ git commit -am "commit message"
 By default git diff will show you any uncommitted changes since the last commit.
 git diff
 
-HEAD???
+
+## HEAD
 
 git diff can be passed Git refs to commits to diff. Some example refs are, HEAD, tags, and branch names. Every commit in Git has a commit ID which you can get when you execute GIT LOG. You can also pass this commit ID to git diff.
 
-Comparing files from two branches
+## Comparing files from two branches
 git diff main new_branch ./diff_test.txt
 
-.gitignore
+## .gitignore
 Ignored files are usually build artifacts and machine generated files that can be derived from your repository source or should otherwise not be committed. Some common examples are:
 
+## git status
+The git status command lets you see which changes have been staged, which haven’t, and which files aren’t being tracked by Git. 
 
-git status
-The git status command displays the state of the working directory and the staging area. It lets you see which changes have been staged, which haven’t, and which files aren’t being tracked by Git. Status output does not show you any information regarding the committed project history. For this, you need to use git log.
+## git log
+displays committed snapshots
+for reviewing the history of a Git repository 
+
+## reset, revert, checkout, clean
 
 
-The git log command displays committed snapshots. It lets you list the project history, filter it, and search for specific changes. While git status lets you inspect the working directory and the staging area, git log only operates on the committed history.
-
-reset, revert, checkout, clean
-
-One of the best utilities for reviewing the history of a Git repository is the git log command.
 
 You can view all commits across all branches by executing git log --branches=*. The command git branch is used to view and visit other branches. Invoking the command, git branch -a will return a list of all known branch names. One of these branch names can then be logged using git log.
 
