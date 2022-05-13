@@ -49,7 +49,7 @@ Once you’re back in the main branch, you can use either git revert or git rese
 ## git push
 Repo-to-repo collaboration: git push
 
-# git config
+## git config
 Configuration & set up: git config
 Once you have a remote repo setup, you will need to add a remote repo url to your local git config, and set an upstream branch for your local branches. The git remote command offers such utility.
 
