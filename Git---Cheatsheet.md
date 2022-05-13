@@ -1,4 +1,6 @@
-Creating a repository
+==> Try git with a pretend book
+
+## Creating a repository
 
 Creating a branch
 -- merge it
@@ -79,7 +81,7 @@ git commit
 ## Cloning
 git clone <repo> <directory>
 
-## Commiting
+## Committing
 git add <file>
 git add <directory>
 Stage all changes in <directory> for the next commit.
@@ -132,13 +134,9 @@ git checkout main
 Once you’re back in the main branch, you can use either git revert or git reset to undo any undesired changes.
 
 
+## Creating a repository
 
-
-
-
-Creating a repository
-
-Creating a branch
+## Creating a branch
 -- merge it
 ou can use branches to experiment and make edits before committing them to main.
 
@@ -151,12 +149,10 @@ story-edit.txt
 story-edit-reviewed.txt
 Branches accomplish similar goals in GitHub repositories.
 
-==> Try git with a pretend book
-
 Making and committing changes
 
 
-Opening a pull request
+##  Opening a pull request
 
 
 When you open a pull request, you're proposing your changes and requesting that someone review and pull in your contribution and merge them into their branch. Pull requests show diffs, or differences, of the content from both branches. The changes, additions, and subtractions are shown in different colors.
