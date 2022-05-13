@@ -15,11 +15,6 @@ git init \
 git add . \ 
 git commit
 
-## Creating a branch
-
-Branches accomplish similar goals in GitHub repositories.
-Merging a branch
-
 Making and committing changes
 
 ## Pull requests
@@ -32,7 +27,6 @@ Merging your pull request
 
 
 Create a  template and initialize a new git repository from the template
-
 
 
 
@@ -50,12 +44,6 @@ To continue developing, you need to get back to the “current” state of your 
 git checkout main
 
 Once you’re back in the main branch, you can use either git revert or git reset to undo any undesired changes.
-
-
-# Cloning
-
-Cloning an existing repository: git clone
-git clone <repo url>
 
 
 ## git push
@@ -80,9 +68,6 @@ For example,
 git --global user.name "John Smith" git config --global user.email john@example.com
 
 
-## Cloning
-git clone <repo> <directory>
-
 ## Commit
 git add <file>
 git add <directory
@@ -97,19 +82,16 @@ git commit -m "commit message"
 git commit -am "commit message"
 
 
-git log --branches=*.  (View all commits across all branches)
-git branch (view and visit other branches)
-git branch -a   (return a list of all known branch names)
-
-
 ## Cloning
 Cloning to a specific folder
 git clone <repo> <directory>
+Cloning an existing repository: git clone
 
 
 ## git status
 The git status command displays the state of the working directory and the staging area. It lets you see which changes have been staged, which haven’t, and which files aren’t being tracked by Git. Status output does not show you any information regarding the committed project history. For this, you need to use git log. The git status command lets you see which changes have been staged, which haven’t, and which files aren’t being tracked by Git. 
 
+git status lets you inspect both the working directory and the staging area
 
 
 ## git diff
@@ -129,11 +111,20 @@ Ignored files are usually build artifacts and machine generated files that can b
 ## git log
 displays committed snapshots
 for reviewing the history of a Git repository 
+displays committed snapshots (only operates on the committed history)
+
+git log --branches=*.  (View all commits across all branches)
+git branch (view and visit other branches)
+git branch -a   (return a list of all known branch names)
+
 
 
 ## Creating a branch
 -- merge it
 ou can use branches to experiment and make edits before committing them to main.
+
+Branches accomplish similar goals in GitHub repositories.
+Merging a branch
 
 
 ##  Opening a pull request
@@ -143,12 +134,6 @@ Pull requests show diffs, or differences, of the content from both branches
 
 Merging your pull request
 
-
-## git log
-displays committed snapshots (only operates on the committed history)
-
-## git status
-git status lets you inspect both the working directory and the staging area
 
 ## git checkout
 
