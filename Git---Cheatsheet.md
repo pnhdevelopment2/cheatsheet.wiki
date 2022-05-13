@@ -76,11 +76,10 @@ git add . \
 git commit
 
 
-Cloning to a specific folder
+## Cloning
 git clone <repo> <directory>
 
-it’s important to create atomic commits so that it’s easy to track down bugs and revert changes with minimal impact on the rest of the project.
-
+## Commiting
 git add <file>
 git add <directory>
 Stage all changes in <directory> for the next commit.
