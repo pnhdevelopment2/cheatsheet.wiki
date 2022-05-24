@@ -1,5 +1,30 @@
 ==> Try git with a pretend book
 
+## .gitignore
+Ignored files are usually build artifacts and machine generated files that can be derived from your repository source or should otherwise not be committed.
+
+
+## git log
+displays committed snapshots
+for reviewing the history of a Git repository 
+displays committed snapshots (only operates on the committed history)
+
+git log --branches=*.  (View all commits across all branches)
+git branch (view and visit other branches)
+git branch -a   (return a list of all known branch names)
+
+
+
+## git config
+Configuration & set up: git config
+Once you have a remote repo setup, you will need to add a remote repo url to your local git config, and set an upstream branch for your local branches. The git remote command offers such utility.
+
+
+## git remote add 
+git remote add <remote_name> <remote_repo_url>
+
+
+
 ## Creating a repository
 
 git init
@@ -17,6 +42,8 @@ git commit
 
 Making and committing changes
 
+
+
 ## Pull requests
 
 
@@ -27,7 +54,6 @@ Merging your pull request
 
 
 Create a  template and initialize a new git repository from the template
-
 
 
 ## Git checkout
@@ -48,14 +74,6 @@ Once you’re back in the main branch, you can use either git revert or git rese
 
 ## git push
 Repo-to-repo collaboration: git push
-
-## git config
-Configuration & set up: git config
-Once you have a remote repo setup, you will need to add a remote repo url to your local git config, and set an upstream branch for your local branches. The git remote command offers such utility.
-
-
-## git remote add 
-git remote add <remote_name> <remote_repo_url>
 
 
 ## git push
@@ -104,21 +122,6 @@ Comparing files from two branches
 git diff main new_branch ./diff_test.txt
 
 
-## .gitignore
-Ignored files are usually build artifacts and machine generated files that can be derived from your repository source or should otherwise not be committed.
-
-
-## git log
-displays committed snapshots
-for reviewing the history of a Git repository 
-displays committed snapshots (only operates on the committed history)
-
-git log --branches=*.  (View all commits across all branches)
-git branch (view and visit other branches)
-git branch -a   (return a list of all known branch names)
-
-
-
 ## Creating a branch
 -- merge it
 ou can use branches to experiment and make edits before committing them to main.
@@ -153,7 +156,4 @@ Checking out an old file does not move the HEAD pointer. It remains on the same 
 
 
 ## reset, revert, checkout, clean
-
-
-
 
