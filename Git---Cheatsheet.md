@@ -9,21 +9,12 @@ displays committed snapshots
 for reviewing the history of a Git repository 
 displays committed snapshots (only operates on the committed history)
 
-git log --branches=*.  (View all commits across all branches)
-git branch (view and visit other branches)
-git branch -a   (return a list of all known branch names)
-
-
-
 ## git config
 Configuration & set up: git config
 Once you have a remote repo setup, you will need to add a remote repo url to your local git config, and set an upstream branch for your local branches. The git remote command offers such utility.
 
-
 ## git remote add 
 git remote add <remote_name> <remote_repo_url>
-
-
 
 ## Creating a repository
 
@@ -120,15 +111,6 @@ git diff can be passed Git refs to commits to diff. Some example refs are, HEAD,
 
 Comparing files from two branches
 git diff main new_branch ./diff_test.txt
-
-
-## Creating a branch
--- merge it
-ou can use branches to experiment and make edits before committing them to main.
-
-Branches accomplish similar goals in GitHub repositories.
-Merging a branch
-
 
 ##  Opening a pull request
 
