@@ -139,3 +139,21 @@ Checking out an old file does not move the HEAD pointer. It remains on the same 
 
 ## reset, revert, checkout, clean
 
+
+## Switching branches
+git checkout [other branch]
+git checkout master
+or
+git switch [other branch]
+
+## Renaming branches
+git branch -m <new-name> [if you are currently on the branch you want to rename]
+
+Renaming a remote branch:
+git push origin --delete <old-name> [first, delete current/old branch]
+git push -u origin <new-name> [then, push new local branch with correct name]
+
+## Undoing your work
+git revert [id] (undoes changes made by a particular commit)
+git reset [id] --hard (permanently undoes all changes up to the mentioned id)
+
