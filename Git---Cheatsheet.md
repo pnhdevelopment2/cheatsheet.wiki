@@ -157,3 +157,81 @@ git push -u origin <new-name> [then, push new local branch with correct name]
 git revert [id] (undoes changes made by a particular commit)
 git reset [id] --hard (permanently undoes all changes up to the mentioned id)
 
+
+Rebase
+git rebase -- an alternative to git merge
+rebase moves a branch on top of the master branch, instead of merging it (helps avoid messy branching/merging when you have many developers)
+
+To avoid file conflicts with your team: just before you merge your branch with the master branch -- 
+git checkout master
+git pull
+git checkout <my-new-branch>
+git rebase master
+git checkout master
+git rebase <my-new-branch>
+git push
+
+Comparing branches:
+git log main..feature/uploader [compares main branch to feature/uploader branch]
+
+Delete a branch
+git branch -d <branch-name> [will only work after the branch is merged]
+git branch -D <branch-name> [will work even if the branch hasn't been merged]
+
+---
+git checkout -b <new-feature-branch-name> [creates a new branch and automatically checks it out]
+
+---
+
+You don't want to locally merge a branch into your master branch, because you want colleagues to review your changes before they're merged into master. So, you only want to push your local branch to the remote repo for your colleagues to review
+git push origin <branch-name>
+
+## Branches
+
+You can use branches to experiment and make edits before committing them to main.
+branches --> each branch can be used for an individual developer on the team
+
+git log --branches=*.  (View all commits across all branches)
+git branch (view and visit other branches)
+git branch -a   (return a list of all known branch names)
+
+
+## Creating a new branch
+
+git branch my-new-branch [starts a new branch on the currently checked out revision]
+git branch my-new-branch 2d678drw [starts a new branch on revision 2d678drw]
+
+
+
+## Merging a branch
+
+For example, to merge feature-a branch into master branch:
+git checkout master  [make sure you're on the master branch]
+git merge <feature-a>
+
+
+
+Dealing with file conflicts - example;
+git merge <feature-c>
+CONFLICT MESSAGE!
+Then fix the files where the conflict is occurring, then...
+git add .
+git commit
+[Problem solved !]
+
+
+
+Pro tip:
+before you make any changes, always pull from the remote repo in case anyone has made any changes:
+git checkout master
+git pull origin master
+
+Forking and contributing to a github project
+Forking -- creates a copy of a repo from someone's account onto your own account
+You can then clone the repo onto your desktop
+Make your changes locally, them push them into your local repo
+Go to your local repo webpage on github, then click 'new pull request,' then click on 'create pull request'
+You can't merge changes on a project yourself, only the original creator has that authority
+
+
+
