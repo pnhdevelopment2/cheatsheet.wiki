@@ -234,4 +234,13 @@ Go to your local repo webpage on github, then click 'new pull request,' then cli
 You can't merge changes on a project yourself, only the original creator has that authority
 
 
+## Undo a Commit
+git revert [commit-id] (if a file conflict happens, decide how you want to resolve it, then make another commit)
 
+HEAD always points to the current branch in the repository
+
+## Remove untracked files
+git clean
+
+Unstage a file
+git restore --staged <file-name.ext>
