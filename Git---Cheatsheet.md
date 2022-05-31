@@ -244,3 +244,9 @@ git clean
 
 Unstage a file
 git restore --staged <file-name.ext>
+
+
+Changing repo name:
+Change remote repo name via Github GUI, then locally type:
+git remote -v    # (View existing remotes)
+git remote rename origin destination    # (Change remote name from 'old-name' to 'new-name')
