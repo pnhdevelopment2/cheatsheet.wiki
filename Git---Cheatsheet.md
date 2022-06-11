@@ -250,3 +250,14 @@ Changing repo name:
 Change remote repo name via Github GUI, then locally type:
 git remote -v    # (View existing remotes)
 git remote rename origin destination    # (Change remote name from 'old-name' to 'new-name')
+
+## git push origin branchname
+
+'Origin' is used instead of that original repository's URL - and thereby makes referencing much easier. In Git, "origin" is a shorthand name for the remote repository that a project was originally cloned from. 
+
+git push # Shortcut for “git push origin master”
+
+## To push all your branches:
+git push REMOTE --all  (REMOTE = the name of the remote, for example "origin")
+
+
