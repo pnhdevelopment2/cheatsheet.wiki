@@ -256,7 +256,9 @@ We added a new method to the prototype in order to make it accessible to all the
 ## Create a class
 
 
-There are two ways of creating a class: 1. class declaration  2. class expression
+There are two ways of creating a class: 
+1. class declaration  
+2. class expression
 
 
 ```
