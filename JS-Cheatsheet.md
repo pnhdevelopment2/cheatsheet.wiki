@@ -194,8 +194,7 @@ printButton.onclick = function() {
 
 
 ## Prototypes
-That being said, let's review prototypal inheritance before we jump into classes.
-
+``
 function Person(name,age) {
   this.name = name;
   this.age = age;
@@ -212,10 +211,8 @@ alberto.greet();
 // Hello, my name is Alberto
 caroline.greet();
 // Hello, my name is Caroline
-
+``
 We added a new method to the prototype in order to make it accessible to all the new instances of Person that we created.
-
-Ok, now that I refreshed your knowledge of prototypal inheritance, let's have a look at classes.
 
 
 ## Create a class
