@@ -134,6 +134,86 @@ var primes = [3, 5, 7]; // [3, 5, 7]
 primes.unshift(1); // [1, 3, 5, 7]
 ```
 
+## Removing elements from an array
+
+### pop()
+
+`pop()` removes the last item from the array and returns it:
+
+```
+var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
+primes.pop(); // [1, 3, 5]
+```
+
+Because this method also returns the element being removed, that value can be assigned to another variable or used in other ways:
+
+```
+var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
+var n = primes.pop(); // n == 7; primes == [1, 3, 5];
+```
+
+### shift()
+
+`shift()` removes the first element from the array and returns it. `shift()` is the opposite of `unshift()`.
+
+### splice()
+
+`splice()` lets you cut out elements from the middle of an array, or add new elements there.
+
+`splice()` allows you both cut elements out of an array and insert new ones at the same time. 
+
+For example, this code removes the first element:
+
+```
+var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
+people.splice(0,1); // ['Daphne', 'Velma', 'Shaggy']
+```
+
+Note that this method returns the element(s) being removed from the array. Moreover, splice() returns the element(s) as an array, regardless of how many elements are spliced from the original:
+
+``
+var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
+var person = people.splice(0,1); // person == ['Fred']
+```
+
+This next bit of code does not remove any elements, but adds two new values as the third and fourth items in the array:
+```
+var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
+people.splice(2, 0, 'Charlie', 'Mac');
+```
+
+This next bit of code does not remove any elements, but adds two new values as the third and fourth items in the array:
+
+```
+var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
+people.splice(2, 0, 'Charlie', 'Mac');
+```
+
+If you provide a negative starting point, the alteration will begin counting backward from the end of the array (Figure 6.19):
+
+```
+var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
+people.splice(-1, 1);
+```
+
+### slice()
+
+`slice()` never affects the original array and always returns an array, even if it’s an array of only one element.
+
+
+`slice()` takes a starting point (an indexed position in the array) and an optional ending point and returns the corresponding element(s):
+
+```
+var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
+var twoPrimes = primes.slice(0,2);
+// primes == [1, 3, 5, 7]; twoPrimes == [1, 3];
+
+var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
+var aPrime = primes.slice(-2);  // [5, 7]
+var bPrime = primes.slice(-2, -1); // [5]
+```
+
+
 ## Multidimensional Arrays
 
 ```
@@ -149,6 +229,12 @@ To reference an element in an inner array, follow the primary array name, plus t
 grid[0][0]; // 2, first item in the first subarray
 grid[1][2]; // 5, third item in the second subarray
 ```
+Another alternative to push() is concat(), which performs concatenation for arrays. It also takes one or more values, but unlike push(), arrays present in the values to be added will be expanded to separate elements and then added:
+
+var primes = [];
+primes.concat(1, [3, 5, 7]); // [1, 3, 5, 7]
+In this regard, the concat() method can be used to flatten multidimensional arrays into a one-dimensional array.
+
 
 ### Loop through a multidimensional array
 
@@ -163,70 +249,6 @@ for (var i = 0, count1 = grid.length; i < count; i++) {
 
 } // End of outer for loop.
 ```
-
-Another alternative to push() is concat(), which performs concatenation for arrays. It also takes one or more values, but unlike push(), arrays present in the values to be added will be expanded to separate elements and then added:
-
-var primes = [];
-primes.concat(1, [3, 5, 7]); // [1, 3, 5, 7]
-In this regard, the concat() method can be used to flatten multidimensional arrays into a one-dimensional array.
-
-
-Just as you can add elements to an array using multiple methods, there are several methods for removing elements from an array. The first is pop(), which removes the last item from the array and returns it:
-
-var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
-primes.pop(); // [1, 3, 5]
-Because this method also returns the element being removed, that value can be assigned to another variable or used in other ways:
-
-var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
-var n = primes.pop(); // n == 7; primes == [1, 3, 5];
-The shift() method removes the first element from the array and returns it. In other words, shift() is the corollary to unshift()
-
-If you need to cut out elements from the middle of an array, or add new elements there, you can invoke splice(). This method lets you both cut elements out of an array and insert new ones at the same time. 
-
-For example, this code removes the first element:
-
-var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
-people.splice(0,1); // ['Daphne', 'Velma', 'Shaggy']
-
-
-Note that this method returns the element(s) being removed from the array. Moreover, splice() returns the element(s) as an array, regardless of how many elements are spliced from the original:
-
-var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
-var person = people.splice(0,1); // person == ['Fred']
-This next bit of code does not remove any elements, but adds two new values as the third and fourth items in the array:
-
-var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
-people.splice(2, 0, 'Charlie', 'Mac');
-
-
-This next bit of code does not remove any elements, but adds two new values as the third and fourth items in the array:
-
-var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
-people.splice(2, 0, 'Charlie', 'Mac');
-If you provide a negative starting point, the alteration will begin counting backward from the end of the array (Figure 6.19):
-
-var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
-people.splice(-1, 1);
-
-
-One last array method to be discussed is slice(). The slice() method takes a starting point—an indexed position in the array—and an optional ending point and returns the corresponding element(s):
-
-var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
-var twoPrimes = primes.slice(0,2);
-// primes == [1, 3, 5, 7]; twoPrimes == [1, 3];
-
-
-var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
-var aPrime = primes.slice(-2);  // [5, 7]
-var bPrime = primes.slice(-2, -1); // [5]
-Note that the slice() method never affects the original array and always returns an array, even if it’s an array of only one element.
-
-
-
-printButton.onclick = function() {
-    window.print();
-};
-
 
 
 ## Prototypes
