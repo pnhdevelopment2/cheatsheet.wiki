@@ -171,7 +171,7 @@ people.splice(0,1); // ['Daphne', 'Velma', 'Shaggy']
 
 Note that this method returns the element(s) being removed from the array. Moreover, splice() returns the element(s) as an array, regardless of how many elements are spliced from the original:
 
-``
+```
 var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
 var person = people.splice(0,1); // person == ['Fred']
 ```
