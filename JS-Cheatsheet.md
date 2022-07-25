@@ -106,11 +106,7 @@ var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
 
 var collection = [1, 'Fred', 'Daphne', 2, false];
 
-var people = ['Fred', 'Daphne', 'Velma', 'Shaggy'];
-console.log(people);
-alert(people);
-
-alert(people[0]);
+var people = ['Fred', 'Daphne', 'Velma', 'Shaggy']; // Then try console.log(people); alert(people); alert(people[0]);
 ```
 
 ## Removing Array Elements
@@ -260,12 +256,10 @@ We added a new method to the prototype in order to make it accessible to all the
 ## Create a class
 
 
-There are two ways of creating a class:
+There are two ways of creating a class: 1. class declaration  2. class expression
+
 
 ```
-class declaration
-class expression
-
 // class declaration
 class Person {
 
