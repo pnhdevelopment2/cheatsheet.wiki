@@ -1,6 +1,6 @@
 Js Cheatsheet
 
-The Switch Conditional
+## The Switch Conditional
 
 it can be a much cleaner, more legible alternative to a long if-else if-else:
 
@@ -51,7 +51,7 @@ alert(((myVar !== undefined) ? 'Has a value' : 'Does not have a value'));
 var msg = 'The number ' + n + ' is ' + (( (n % 2) == 0) ? 'even' : 'odd');
 
 
-The while Loop
+## The while Loop
 
 The second primary type of loop in JavaScript is while. Its syntax is much more straightforward:
 
@@ -73,7 +73,7 @@ if (some_other_condition) break;
 }
 
 
-Creating Arrays
+## Creating Arrays
 
 var myList = new Array(1, 2, 3);
 var people = new Array('Fred', 'Daphne', 'Velma', 'Shaggy');
@@ -92,7 +92,8 @@ alert(people);
 
 alert(people[0]);
 
-Removing Array Elements
+## Removing Array Elements
+
 delete people[0];
 
 An alternative way to add an element to an array is to use the push() method. It takes one or more arguments as the values to be appended:
@@ -180,19 +181,19 @@ var twoPrimes = primes.slice(0,2);
 
 
 var primes = [1, 3, 5, 7]; // [1, 3, 5, 7]
-var aPrime = primes.slice(-2);  // [5, 7]
+var aPrime = primes.slice(-2);  // [5, 7]
 var bPrime = primes.slice(-2, -1); // [5]
 Note that the slice() method never affects the original array and always returns an array, even if it’s an array of only one element.
 
 
 
 printButton.onclick = function() {
-    window.print();
+    window.print();
 };
 
 
 
-Prototypes
+## Prototypes
 That being said, let's review prototypal inheritance before we jump into classes.
 
 function Person(name,age) {
@@ -217,7 +218,7 @@ We added a new method to the prototype in order to make it accessible to all the
 Ok, now that I refreshed your knowledge of prototypal inheritance, let's have a look at classes.
 
 
-Create a class
+## Create a class
 
 
 There are two ways of creating a class:
@@ -279,7 +280,7 @@ Person.info();
 // I am a Person class, nice to meet you
 
 
-set and get
+## set and get
 We can use setter and getter methods to set and get values inside our class.
 
 class Person {
@@ -309,7 +310,7 @@ alberto.nicknames;
 
 
 
-Extending our class
+## Extending our class
 What if we want to have a new class that inherits from our previous one? We use extends keyword for this purpose.
 
 // our initial class
@@ -339,7 +340,7 @@ class Adult extends Person {
 const alberto = new Adult("Alberto",26,"software developer");
 
 
-Extending Arrays
+## Extending Arrays
 
 / we create a new `class`room
 const my`class` = new `class`room('1A',[
@@ -348,7 +349,6 @@ const my`class` = new `class`room('1A',[
   {name: "Jim", mark: 8},
   {name: "Jon", mark: 10},]
 );
-
 
 
 class `class`room extends Array {
@@ -454,7 +454,7 @@ myPromise
   // second value
 
 
-Generator
+## Generator
 
 A generator function is a function that we can start and stop, for an indefinite amount of time. And, restart with the possibility of passing additional data at a later point in time.
 
@@ -513,8 +513,4 @@ array.includes(2);
 // true
 array.includes(3);
 // false
-
-
-
-
 
