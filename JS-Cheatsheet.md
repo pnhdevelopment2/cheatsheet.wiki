@@ -194,7 +194,7 @@ printButton.onclick = function() {
 
 
 ## Prototypes
-``
+`
 function Person(name,age) {
   this.name = name;
   this.age = age;
@@ -211,7 +211,7 @@ alberto.greet();
 // Hello, my name is Alberto
 caroline.greet();
 // Hello, my name is Caroline
-``
+`
 We added a new method to the prototype in order to make it accessible to all the new instances of Person that we created.
 
 
