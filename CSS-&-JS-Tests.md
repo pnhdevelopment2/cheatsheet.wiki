@@ -65,5 +65,5 @@ CSS testing tools:
 - Kobold
 - Quixote
 - CSSCritic
-PhantomCSS
-WebdriverCSS
+- PhantomCSS
+- WebdriverCSS
