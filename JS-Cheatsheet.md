@@ -194,7 +194,7 @@ printButton.onclick = function() {
 
 
 ## Prototypes
-`
+``
 function Person(name,age) {
   this.name = name;
   this.age = age;
@@ -211,7 +211,7 @@ alberto.greet();
 // Hello, my name is Alberto
 caroline.greet();
 // Hello, my name is Caroline
-`
+``
 We added a new method to the prototype in order to make it accessible to all the new instances of Person that we created.
 
 
@@ -220,6 +220,7 @@ We added a new method to the prototype in order to make it accessible to all the
 
 There are two ways of creating a class:
 
+```
 class declaration
 class expression
 
@@ -231,7 +232,7 @@ class Person {
 // class expression
 const person = class Person {
 }
-
+```
 
 We only need a method called constructor 
 
