@@ -2,83 +2,103 @@ Js Cheatsheet
 
 ## The Switch Conditional
 
-it can be a much cleaner, more legible alternative to a long if-else if-else:
+It can be a much cleaner, more legible alternative to a long if-else if-else:
 
+```
 switch (expression) {
-case value1:
-// Execute these statements.
-break;
-case value2:
-// Execute these statements instead.
-break;
-default:
-// No, execute these statements.
-break;
+ 
+  case value1:
+  // Execute these statements.
+  break;
+  
+  case value2:
+  // Execute these statements instead.
+  break;
+  
+  default:
+  // No, execute these statements.
+  break;
+
 }
-
-
+```
 
 A fallthrough is where multiple cases have the same resulting statements, made possible by not using a break for every case:
 
+```
 switch (weekday) {
-case 'Monday':
-case 'Wednesday':
-case 'Friday':
-// Execute these statements.
-break;
-case 'Tuesday':
-case 'Thursday':
-// Execute these statements instead.
-break;
-default:
-// The default statements.
-break;
-}
-In that code, if the weekday variable has a value of Monday, Wednesday, or Friday, the first set of statements will be executed. If it has a value of Tuesday or Thursday, the second set will apply. If weekday has any other value, including but not limited to Saturday and Sunday, the default statements will be executed.
 
+  case 'Monday':
+  case 'Wednesday':
+  case 'Friday':
+  // Execute these statements.
+  break;
+  
+  case 'Tuesday':
+  case 'Thursday':
+  // Execute these statements instead.
+  break;
+  
+  default:
+  // The default statements.
+  break;
+
+}
+```
+
+In that code, if the weekday variable has a value of Monday, Wednesday, or Friday, the first set of statements will be executed. If it has a value of Tuesday or Thursday, the second set will apply. If weekday has any other value, including but not limited to Saturday and Sunday, the default statements will be executed.
 
 (To be clear, however, when you only have two cases, you shouldn’t be using a switch.)
 
 
 
-ternary or trinary operator in other languages (it has three components). Its syntax is:
+## Ternary or trinary operator 
 
+It has three components. Its syntax is:
+
+```
 (condition) ? return_if_true : return_if_false;
 
 var even = ( (n % 2) === 0) ? true : false;
 
 alert(((myVar !== undefined) ? 'Has a value' : 'Does not have a value'));
 var msg = 'The number ' + n + ' is ' + (( (n % 2) == 0) ? 'even' : 'odd');
-
+```
 
 ## The while Loop
 
-The second primary type of loop in JavaScript is while. Its syntax is much more straightforward:
+The second primary type of loop in JavaScript is a while loop. Its syntax is much more straightforward:
 
+```
 while (condition) {
-// Statements to be executed.
+  // Statements to be executed.
 }
+```
+
 A counterpart to the while loop is do...while:
 
+```
 do {
-// Statements to be executed.
+  // Statements to be executed.
 } while (condition);
+```
+
 Unlike the while loop, the do...while loop will always be executed at least once, as its condition is not checked until after the first, and every subsequent, execution. Do note that there’s a semicolon that terminates the construct, after the condition.
 
 
-
 Along with the conditionals and loops, there are a couple of useful control statements to be familiar with. You’ve already seen one: break, used to exit a switch conditional. It can also be used to exit a loop:
-while (condition) {
-if (some_other_condition) break;
-}
 
+```
+while (condition) {
+  if (some_other_condition) break;
+}
+```
 
 ## Creating Arrays
 
+```
 var myList = new Array(1, 2, 3);
 var people = new Array('Fred', 'Daphne', 'Velma', 'Shaggy');
 var options = new Array(true, false);
-
 
 var myVar = [];
 var myList = [1, 2, 3];
@@ -91,42 +111,62 @@ console.log(people);
 alert(people);
 
 alert(people[0]);
+```
 
 ## Removing Array Elements
 
+```
 delete people[0];
+```
 
-An alternative way to add an element to an array is to use the push() method. It takes one or more arguments as the values to be appended:
+## Adding Array Elements
 
+### push()
+```
 var primes = [];
 primes.push(1); // [1]
 primes.push(3, 5, 7); // [1, 3, 5, 7]
+```
 
-One thing to be aware of when using push() is that if a value being pushed onto an array is itself an array, the new value will be added intact (i.e., creating a multidimensional array; see the following sidebar).
+When using push(), if a value being pushed onto an array is itself an array, the new value will be a multidimensional array.
 
-An alternative to push() is unshift(). It forces new items onto the front of the array, pushing the array’s existing elements back as needed:
+### unshift()
+unshift() forces new items onto the front of the array, pushing the array’s existing elements back as needed:
 
+```
 var primes = [3, 5, 7]; // [3, 5, 7]
 primes.unshift(1); // [1, 3, 5, 7]
+```
 
+## Multidimensional Arrays
 
-Multidimensional Arrays
+```
 var grid = [[2, 4, 6, 8], [1, 3, 5]];
 Each subarray has its own length property, too:
 grid.length; // 2
 grid[0].length; // 4
 grid[1].length; // 3
+```
 
 To reference an element in an inner array, follow the primary array name, plus the appropriate index, followed by the inner array’s index:
+```
 grid[0][0]; // 2, first item in the first subarray
 grid[1][2]; // 5, third item in the second subarray
-You can loop through a multidimensional array by using nested for loops:
-for (var i = 0, count1 = grid.length; i < count; i++) {
-for (var j = 0, count2 = grid[i].length; j < count2; j++) {
-// Use grid[i][j].
-} // End of inner for loop.
-} // End of outer for loop.
+```
 
+### Loop through a multidimensional array
+
+Use nested for loops:
+
+```
+for (var i = 0, count1 = grid.length; i < count; i++) {
+
+  for (var j = 0, count2 = grid[i].length; j < count2; j++) {
+    // Use grid[i][j].
+  } // End of inner for loop.
+
+} // End of outer for loop.
+```
 
 Another alternative to push() is concat(), which performs concatenation for arrays. It also takes one or more values, but unlike push(), arrays present in the values to be added will be expanded to separate elements and then added:
 
@@ -194,7 +234,8 @@ printButton.onclick = function() {
 
 
 ## Prototypes
-``
+
+```
 function Person(name,age) {
   this.name = name;
   this.age = age;
@@ -211,7 +252,8 @@ alberto.greet();
 // Hello, my name is Alberto
 caroline.greet();
 // Hello, my name is Caroline
-``
+```
+
 We added a new method to the prototype in order to make it accessible to all the new instances of Person that we created.
 
 
