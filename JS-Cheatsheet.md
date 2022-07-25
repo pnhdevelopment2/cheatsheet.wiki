@@ -255,11 +255,9 @@ We added a new method to the prototype in order to make it accessible to all the
 
 ## Create a class
 
-
 There are two ways of creating a class: 
 1. class declaration  
 2. class expression
-
 
 ```
 // class declaration
@@ -272,8 +270,9 @@ const person = class Person {
 }
 ```
 
-We only need a method called constructor 
+We only need a method called constructor:
 
+```
 class Person {
   constructor(name,age){
     this.name = name;
@@ -289,14 +288,13 @@ class Person {
 
 const alberto = new Person("Alberto",26);
 
-alberto.greet();
-// Hello, my name is Alberto and I am 26 years old
-alberto.farewell();
-// goodbye friend
-
+alberto.greet(); // Hello, my name is Alberto and I am 26 years old
+alberto.farewell(); // goodbye friend
+```
 
 But what if we want a method that can only be accessed by the class itself?
 
+```
 class Person {
   constructor(name,age){
     this.name = name;
@@ -309,16 +307,16 @@ class Person {
 }
 const alberto = new Person("Alberto",26);
 
-alberto.info();
-// TypeError: alberto.info is not a function
+alberto.info(); // TypeError: alberto.info is not a function
 
-Person.info();
-// I am a Person class, nice to meet you
-
+Person.info(); // I am a Person class, nice to meet you
+```
 
 ## set and get
-We can use setter and getter methods to set and get values inside our class.
 
+We can use setter and getter methods to set and get values inside our class:
+
+```
 class Person {
   constructor(name,surname) {
     this.name = name;
@@ -343,12 +341,14 @@ alberto.nicknames = "Albi";
 // then we call the getter
 alberto.nicknames;
 // "Your nickname is Albi"
-
+```
 
 
 ## Extending our class
+
 What if we want to have a new class that inherits from our previous one? We use extends keyword for this purpose.
 
+```
 // our initial class
 class Person {
   constructor(name,age){
@@ -359,7 +359,6 @@ class Person {
     console.log(`Hello, my name is ${this.name} and I am ${this.age} years old` );
   }
 }
-
 
 // our new class
 class Adult extends Person {
@@ -374,10 +373,11 @@ class Adult extends Person {
 }
 
 const alberto = new Adult("Alberto",26,"software developer");
-
+```
 
 ## Extending Arrays
 
+```
 / we create a new `class`room
 const my`class` = new `class`room('1A',[
   {name: "Tim", mark: 6},
@@ -385,7 +385,6 @@ const my`class` = new `class`room('1A',[
   {name: "Jim", mark: 8},
   {name: "Jon", mark: 10},]
 );
-
 
 class `class`room extends Array {
   // we use rest operator to grab all the students
@@ -420,32 +419,33 @@ for(const student of my`class`) {
 // Object { name: "Jim", grade: 8 }
 // Object { name: "Jon", grade: 10 }
 // Object { name: "Timmy", grade: 7 }
+```
 
+## Synchronous Javascript 
 
-
-
-JavaScript work synchronously which means that each block of code will be executed after the previous one.
+JavaScript works synchronously which means that each block of code will be executed after the previous one.
 
 const data = fetch(‘your-api-url-goes-here’);
 console.log(“Finished”);
 console.log(data);
 
-In case of synchronous code we would expect the line subsequent line to be called only after the fetch has been complete but in reality what is going to happen is that fetch will be called and straight away the subsequent two console.log will also be called, resulting in the last one console.log(data) to return undefined.
+In case of synchronous code we would expect the subsequent line to be called only after the fetch has been complete, but in reality, what is going to happen is that fetch will be called and straight away and the subsequent two console.log will also be called, resulting in the last one console.log(data) to return undefined.
+
 This happens because fetch performs asynchronously, which means that the code won't stop running once it hits that line but, instead, will continue executing.
+
 What we need, is a way of waiting until fetch returns us something before we continue executing our code.
+
 To avoid this we would use callbacks or promises.
 
+You may have heard of something called callback hell, which is something that happens when we try to write asynchronous code as if it was synchronous, meaning that we try to chain each block of code after the other. In simple words it would something like: do A, If A do B, if B do C and so on and so forth.
 
-You may have heard of something called callback hell, which is something that happens when we try to write asynchronous code as if it was synchronous, meaning that we try to chain each block of code after the other.
-In simple words it would something like:
-do A, If A do B, if B do C and so on and so forth.
-Promises will help us escape this "hell" and improve our code.
+## Promises
 
+Promises will help us escape callback "hell" and improve our code.
 
 A Promise is an object representing the eventual completion or failure of an asynchronous operation.
 
-
-
+```
 const myPromise = new Promise((resolve, reject) => {
   resolve("The value we get from the promise");
 });
@@ -455,9 +455,11 @@ myPromise.then(
     console.log(data);
   });
 // The value we get from the promise
+```
 
 We immediately resolved our promise and can see the result in the console.
 
+```
 const myPromise = new Promise((resolve, reject) => {
   setTimeout(() => {
       resolve("The value we get from the promise");
@@ -488,12 +490,13 @@ myPromise
   });
   // catch an error
   // second value
-
+```
 
 ## Generator
 
-A generator function is a function that we can start and stop, for an indefinite amount of time. And, restart with the possibility of passing additional data at a later point in time.
+A generator function is a function that we can start and stop, for an indefinite amount of time - and restart, with the possibility of passing additional data later on.
 
+```
 function* fruitList(){
   yield 'Banana';
   yield 'Apple';
@@ -502,16 +505,11 @@ function* fruitList(){
 
 const fruits = fruitList();
 
-fruits;
-// Generator
-fruits.next();
-// Object { value: "Banana", done: false }
-fruits.next();
-// Object { value: "Apple", done: false }
-fruits.next();
-// Object { value: "Orange", done: false }
-fruits.next();
-// Object { value: undefined, done: true }
+fruits; // Generator
+fruits.next(); // Object { value: "Banana", done: false }
+fruits.next(); // Object { value: "Apple", done: false }
+fruits.next(); // Object { value: "Orange", done: false }
+fruits.next(); // Object { value: undefined, done: true }
 
 
 // create an array of fruits
@@ -524,29 +522,31 @@ function* loop(arr) {
   }
 }
 
-
 const fruitGenerator = loop(fruitList);
-fruitGenerator.next();
-// Object { value: "I like to eat Bananas", done: false }
-fruitGenerator.next();
-// Object { value: "I like to eat Apples", done: false }
-fruitGenerator.next().value;
-// "I like to eat Oranges"
+fruitGenerator.next(); // Object { value: "I like to eat Bananas", done: false }
+fruitGenerator.next(); // Object { value: "I like to eat Apples", done: false }
+fruitGenerator.next().value; // "I like to eat Oranges"
+```
 
+## Set
 
 A Set is an Object where we can store unique values of any type.
-We have two ways of iterating over a Set: using .next() or using a for of loop.
-We can use a Set to remove duplicates from an Array since we know it can only hold unique values.
+
+We have two ways of iterating over a Set: 
+1. using .next()
+2. using a for of loop.
+
+We can use a Set to remove duplicates from an Array, since we know it can only hold unique values.
+
 A Map is similar to a Set, but they have key/value pairs.
 
 
+includes() will return true if our array includes a certain element, or false if it doesn't:
 
-The includes() method will return true if our array includes a certain element, or false if it doesn't.
-
+```
 let array = [1,2,4,5];
 
-array.includes(2);
-// true
-array.includes(3);
-// false
+array.includes(2); // true
 
+array.includes(3); // false
+```
