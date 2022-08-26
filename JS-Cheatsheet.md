@@ -1,4 +1,17 @@
-Js Cheatsheet
+## HTML Data-* attribute
+
+```
+<div data-category="cars">BMW</div>
+<div data-category="cars">Merc</div>
+<div data-category="cars">VW</div>
+
+const items = document.querySelectorAll('[data-category]');
+console.log(items);
+
+items.forEach(item => {
+	console.log(item.dataset.category);
+});
+```
 
 ## The Switch Conditional
 
