@@ -1,0 +1,91 @@
+- Core JavaScript / ECMAScript
+- React
+- Riot.js
+- Bootstrap
+- Webpack, NPM, and Yarn
+- Angular
+- jQuery
+- Experience working with e-commerce platforms including: designing and developing online shopping applications; building custom themes and features from scratch; building modifications to existing elements; building plugins, modules and extensions; writing SQL queries; designing and developing APIs; and strong debugging skills
+- work with marketing to identify opportunities to gain and improve organic website traffic, leads, sales, engagement
+- PHP
+- Blazor framework
+- Continuous Integration (CI) and Continuous Delivery (CD) environment.
+- automated unit testing
+- AJAX (for legacy code)
+- Scrum Agile
+- Auth0 and Loading Balanced application
+- Blazer
+- ASP.net core, or Web Assembly.
+- WordPress, Woo Commerce and WP Engine
+- An eye for design and typography
+- An understanding of how design element affects performance marketing metrics
+- C#/.NET experience
+- Typescript experience
+- Database experience desirable
+- WordPress
+- Adobe Creative Suite applications, especially Illustrator, Photoshop and Acrobat Pro
+- Strong PHP & Javascript abilities
+- ASP.net core, or Web Assembly
+- C# JavaScript
+- ASP.net core, or Web Assembly
+- Relational database concepts, design and SQL
+- Prefer 1-2 years experience with Azure SaaS/DB development
+- Experience with Microsoft SQL, writing stored procedures, database design, optimisation and tuning
+- Experience working with e-commerce platforms including: designing and developing online shopping applications; building custom themes and features from scratch; building modifications to existing elements, building plugins, modules and extensions; writing SQL queries; designing and developing APIs; and strong debugging skills.
+- TypeScript experience
+- Experience using Amazon AWS
+- Develop code with the backing of a mature CI/CD platform that has branch deploys
+- Write infrastructure code alongside the actual code that runs the services/products
+- Company wide open source policy allowing open source contribution and release of code as an open source package
+- Ability to blog about work publicly, opportunity to build personal profile using problems solved at work
+- Using a wide range of AWS services in production, including Lambda, DynamoDB, SQS/SNS, Fargate (ECS), all deployed using infrastructure as code (using Pulumi).
+- TypeScript throughout all Node.js and React.js projects
+- GitHub for source control / collaboration with GitHub actions for CI
+- Knockout
+- SQL, WCF
+- Kotlin
+- Elasticsearch
+- C-Panel/ WHM
+- Designing and developing APIs
+- Working with XML
+- SASS (vs SCSS)
+- React.js
+- Redux
+- SCSS
+- ES6
+- Node.js
+- Express.js
+- MongoDB
+- Experience using CSS utility frameworks like Tailwind CSS to develop responsive applications with cross-browser compatibility
+- Experience using Vue.js (or similar JavaScript frameworks such as React or Angular) with Typescript
+- Experience in frontend projects running on Node.js using npm/yarn (or similar)
+- Experience developing within a component library (e.g., Storybook, Fractal, Material UI)
+- Strong UI/UX standards compliance (including A11y/WCAG)
+- Experience using HTML templating frameworks (e.g., LiquidJS, Mustache, Nunjucks etc.)
+- Experience using CSS pre-processors (e.g., SASS/LESS/PostCSS) and/or JavaScript frameworks (e.g., Bootstrap)
+- Experience using, developing for, or working with an enterprise level CMS (e.g., AEM, Optimizely, Sitecore)
+- C# .NET or .NET Core exposure
+- Experience working with large codebases
+- Modular design of large-scale websites
+- Rapidly designing interfaces
+- TypeScript and C#, ReactJS and the like, NodeJS and .NET Core but also some iOS/Android Java/Kotlin, Spring Boot and much more. 
+- REST/GraphQL API
+- We always aim for the right implementation using microservices, K8S and Docker, serverless architecture and DevSecOps principles.
+- AWS, Azure, GCP
+- Adobe Target, Adobe Experience Manager
+- Responsive Design / UX / Bootstrap 
+- CSS preprocessors (Less, Sass, or Stylus)
+- Version Control, Git
+- Build Tools (Grunt, Gulp, Webpack etc)
+- Agile, TDD (Jest, Enzyme, Jasmine etc)
+- Node.js / MEAN or MERN Stack / MongoDB / PostgreSQL
+- Redux / ES6+ / Typescript / GraphQL / Apollo
+- React Native / Flutter / iOS / Android
+- Exposure to Java, .Net, PHP, Python, Golang or Ruby on Rails.
+- Experience leading projects or mentoring junior developers
+- Experience working on greenfield projects (requirements gathering, liaising with clients & stakeholders, architecture, prototyping etc).
+- Vue.js
+- Experience with PHP frameworks e.g. Laravel, Drupal
+- An understanding of AWS services
+- An eye for designing UI/UX
+- Experience building mobile apps (React Native or Flutter preferred)
