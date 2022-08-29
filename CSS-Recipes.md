@@ -1,3 +1,43 @@
+## Stylish First Letter
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  
+  <style>
+    article{
+      font-family: "Calibri";
+    }
+article p:first-child::first-letter {
+  color: hotpink;
+  padding: 0 .3rem;
+  margin: 0 .3rem 0 0;
+  border: 2px solid;
+  border-radius: 8px;
+  font-size: 4rem;
+  float: left;
+  line-height: 1;
+}
+
+  </style>
+</head>
+<body>
+ 
+  <article>
+    <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.</p>
+    <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.</p>
+  </article>
+  
+  
+</body>
+</html>
+```
+
 ## Columns of Lazy-loaded posts
 ```
 <!DOCTYPE html>
