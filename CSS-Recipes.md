@@ -68,3 +68,41 @@
 </html>
 
 ```
+## Image background while lazy-loading 
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .wrapper{
+    width: 100%;
+    max-width: 600px;
+    background: #F8F8F8;
+    position: relative; 
+  }
+  .inner-wrapper{
+    padding-bottom: calc(900% / 16);
+  }
+  .wrapper img{
+     position: absolute; 
+     opacity: 0.6; 
+     width: 100%; 
+     transition: 0.2s;
+  }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="inner-wrapper">
+      <img src="https://loremflickr.com/600/338" alt="">
+    </div>
+  </div>
+</body>
+</html>
+```
+
