@@ -1,3 +1,47 @@
+## Separators between links
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      margin: 1rem;
+    }
+    ul{
+      padding: 0;
+    }
+    ul li{ 
+      display: inline-block; 
+    }
+
+    ul li:not(:last-child){
+      border-right: 1px dotted black;
+      padding-right: 5px;
+    }
+  ul li a{
+    margin: 0.3rem;
+  }
+
+  </style>
+</head>
+<body>
+  
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  
+  
+</body>
+</html>
+```
+
+
 ## Elements on extreme left and right of page
 
 ```
