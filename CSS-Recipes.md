@@ -1,3 +1,195 @@
+
+## Breadcrumbs #1
+
+```
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    a{
+  text-decoration: none;
+  user-select: none;
+  color: #fff;
+  font-family: "Calibri";
+}
+
+.crumb li
+{
+  display: inline-block;
+  padding: 15px;
+  background: #3399ff;
+  transform: skew(-20deg);
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.crumb li:hover{   opacity: 1; }
+
+.crumb li a
+{
+  display: block;
+  transform: skew(20deg);
+}
+
+  </style>
+
+</head>
+<body>
+  
+  <ul class="crumb">
+  <li><a href="#">Level 1</a></li>
+  <li><a href="#">Level 2</a></li>
+  <li><a href="#">Level 3</a></li>
+  <li><a href="#">Level 4</a></li>
+  <li><a href="#">Level 5</a></li>
+
+</ul>
+
+
+</body>
+</html>
+
+```
+
+## Breadcrumbs #2
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    .breadcrumbs {
+  border: 1px solid #cbd2d9;
+  border-radius: 0.3rem;
+  display: inline-flex;
+  overflow: hidden;
+  font-family: "Calibri";
+}
+
+.breadcrumbs__item {
+  background: #fff;
+  color: #333;
+  outline: none;
+  padding: 0.75em 0.75em 0.75em 1.25em;
+  position: relative;
+  text-decoration: none;
+  transition: background 0.2s linear;
+}
+
+.breadcrumbs__item:hover:after,
+.breadcrumbs__item:hover {
+  background: #edf1f5;
+}
+
+.breadcrumbs__item:focus:after,
+.breadcrumbs__item:focus,
+.breadcrumbs__item.is-active:focus {
+  background: #323f4a;
+  color: #fff;
+}
+
+.breadcrumbs__item:after,
+.breadcrumbs__item:before {
+  background: white;
+  bottom: 0;
+  clip-path: polygon(50% 50%, -50% -50%, 0 100%);
+  content: "";
+  left: 100%;
+  position: absolute;
+  top: 0;
+  transition: background 0.2s linear;
+  width: 1em;
+  z-index: 1;
+}
+
+.breadcrumbs__item:before {
+  background: #cbd2d9;
+  margin-left: 1px;
+}
+
+.breadcrumbs__item:last-child {
+  border-right: none;
+}
+
+.breadcrumbs__item.is-active {
+  background: #edf1f5;
+}
+
+  </style>
+
+</head>
+<body>
+  
+ 
+<nav class="breadcrumbs">
+  <a href="#home" class="breadcrumbs__item">Home</a>
+  <a href="#shop" class="breadcrumbs__item">Shop</a> 
+  <a href="#cart" class="breadcrumbs__item">Cart</a>
+  <a href="#checkout" class="breadcrumbs__item is-active">Checkout</a> 
+</nav>
+
+</body>
+</html>
+```
+
+
+## Breadcrumbs #3
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body{
+    font-family: "Calibri";
+  }
+ul.breadcrumb {
+  padding: 10px 16px;
+  list-style: none;
+  background-color: #eee;
+}
+ul.breadcrumb li {
+  display: inline;
+  font-size: 18px;
+}
+ul.breadcrumb li+li:before {
+  padding: 8px;
+  color: black;
+  content: "/\00a0";
+    /*content: ' \02F2';*/
+  /*content: ' \279C';*/
+}
+ul.breadcrumb li a {
+  color: #0275d8;
+  text-decoration: none;
+}
+
+</style>
+</head>
+<body>
+
+<h2>Breadcrumb Pagination</h2>
+<ul class="breadcrumb">
+  <li><a href="#">Home</a></li>
+  <li><a href="#">Pictures</a></li>
+  <li><a href="#">Summer 15</a></li>
+  <li>Italy</li>
+</ul>
+
+</body>
+</html>
+```
+
 ## Stylish First Letter
 
 ```
