@@ -4,23 +4,21 @@ A combinator is something that explains the relationship between the selectors.
 
 There are four different combinators in CSS:
 
--- Descendant Selector (space)
--- Child Selector (>)
--- Adjacent Sibling Selector (+)
--- General Sibling Selector (~)
+1. Descendant Selector (space)
+2. Child Selector (>)
+3. Adjacent Sibling Selector (+)
+4. General Sibling Selector (~)
 
-Descendant Selector (space)
+* Descendant Selector (space)
 For example: ```div.container p {  font-size: 20px; }``` will target all ```<p>``` tags within container div
 
-
-Child Selector (>)
+* Child Selector (>)
 For example: ```div.container > p {  font-size: 20px; }``` will only target ```<p>``` tags that are direct children of container div
 
-Adjacent Sibling Selector (+)
-
+* Adjacent Sibling Selector (+)
 For example: ```div + p { background-color: yellow; }``` will select the ```<p>``` tag that is directly next to the div (and not at a higher or lower nesting than that div)
 
-General Sibling Selector (~)
+* General Sibling Selector (~)
 For example: ```div + p { background-color: yellow; }``` will select the ```<p>``` tags that come AFTER the div (and not at a higher or lower nesting than that div)
 
 ## '@' symbol in CSS
