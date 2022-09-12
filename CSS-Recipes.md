@@ -1131,10 +1131,12 @@ ul.breadcrumb li a {
   <style>
     article{
       font-family: "Calibri";
+      max-width: 650px;
+      margin: auto;
     }
 article p:first-child::first-letter {
   color: hotpink;
-  padding: 0 .3rem;
+  padding: 0.5rem;
   margin: 0 .3rem 0 0;
   border: 2px solid;
   border-radius: 8px;
@@ -1148,8 +1150,8 @@ article p:first-child::first-letter {
 <body>
  
   <article>
-    <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.</p>
-    <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.</p>
+    <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitatibus mollitia em doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesevoluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.</p>
+    <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitat  rerum libero, quas praesevoluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid aibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.uptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum liber utem ex amet perspm doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum uas praesevoluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid aibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolor</p>
   </article>
   
   
