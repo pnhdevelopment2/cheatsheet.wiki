@@ -938,27 +938,28 @@ The above are called at-rules.
   <title>Document</title>
 
   <style>
-    a{
+a{
   text-decoration: none;
   user-select: none;
   color: #fff;
   font-family: "Calibri";
 }
 
-.crumb li
-{
+.crumb li{
   display: inline-block;
   padding: 15px;
   background: #3399ff;
   transform: skew(-20deg);
   cursor: pointer;
   opacity: 0.8;
+  margin-bottom: 4px;
 }
 
-.crumb li:hover{   opacity: 1; }
+.crumb li:hover{   
+  opacity: 1; 
+}
 
-.crumb li a
-{
+.crumb li a{
   display: block;
   transform: skew(20deg);
 }
