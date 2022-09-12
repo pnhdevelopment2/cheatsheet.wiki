@@ -1,3 +1,30 @@
+## Fontawesome Icons
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+  <style>
+    .fa-ul i{
+      color: red;
+    }
+  </style> 
+</head>
+<body>
+  
+  <ul class="fa-ul">
+    <li><span class="fa-li"><i class="fa-solid fa-check-square"></i></span>List icons can</li>
+    <li><span class="fa-li"><i class="fa-solid fa-check-square"></i></span>be used to</li>
+    <li><span class="fa-li"><i class="fa-solid fa-spinner fa-pulse"></i></span>replace bullets</li>
+    <li><span class="fa-li"><i class="fa-regular fa-square"></i></span>in lists</li>
+  </ul>
+</body>
+</html>
+```
+
 ## Underline Hover
 ```
 <ul>
