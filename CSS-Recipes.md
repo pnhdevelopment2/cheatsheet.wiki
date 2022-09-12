@@ -1,3 +1,69 @@
+## Quotes and Images in Text
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    article{
+      max-width: 960px;
+      margin: auto;
+      text-align: justify;
+    }
+
+    h1{
+      margin-left: 60px;
+    }
+    p{
+      margin-left: 60px;
+      margin-right: 60px;
+    }
+
+    img{ 
+      margin-left: 20px; 
+      margin-right: 20px; 
+    }
+
+    blockquote{
+      font-style: italic;
+      font-size: 1.5rem;
+      width: 12rem;
+      text-align: left;
+      display: inline-block;
+      float: left;
+      margin-left: 20px;
+      margin-right: 20px;
+      color: chocolate;
+    }
+  </style>
+</head>
+<body>
+  
+
+<article>
+  <h1>Hello world</h1>
+  <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
+  <img src="http://placekitten.com/200/300" alt="" style="float:left">
+  <p>Lorem ipsum dolor, sit ames officia id placeat consequuntur, voluptates!</p>
+  <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
+  <img src="http://placekitten.com/400/200" alt="" style="float:right">
+  <p>Lorem ipsum dolorexercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
+  <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
+  <blockquote>
+    "But web browsers aren’t like web servers." <br>
+    &mdash; Jeremy Keith, <cite>Mental models</cite> 
+  </blockquote>
+  <p>Lorem ipsum dolorexercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
+  <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
+  <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
+</article>
+
+</body>
+</html>
+```
+
 ## Counter #1
 
 ```
