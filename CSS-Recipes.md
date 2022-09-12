@@ -221,6 +221,173 @@ h2::before {
 
 </html>
 ```
+## Counter #6
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    
+    .number-circle-list {
+   list-style: none;
+   padding-left: 1rem;
+   counter-reset: circle-counter;
+}
+ .number-circle-list--list-item {
+   counter-increment: circle-counter;
+   margin-bottom: 0.25rem;
+}
+ .number-circle-list--list-item:before {
+   content: counter(circle-counter);
+   background-color: #e1e1e1;
+   width: 1.5rem;
+   height: 1.5rem;
+   border-radius: 50%;
+   display: inline-block;
+   font-size: 0.75rem;
+   line-height: 1.5rem;
+   color: black;
+   text-align: center;
+   margin-right: 0.5rem;
+   position: relative;
+   top: -2px;
+}
+ .number-circle-list--list-item:last-child {
+   margin-bottom: 0;
+}
+ .number-circle-list--list-item .number-circle-list--list-item {
+   margin-left: 0.25rem;
+}
+ .number-circle-list--primary-color .number-circle-list--list-item:before {
+   background-color: #0d5cab;
+   color: white;
+}
+ .number-circle-list--secondary-color .number-circle-list--list-item:before {
+   background-color: #72c267;
+   color: white;
+}
+ .number-circle-list--tertiary-color .number-circle-list--list-item:before {
+   background-color: #168dde;
+   color: white;
+}
+ html {
+   font-size: 16px;
+}
+ body {
+   margin: 1rem;
+}
+ 
+
+  </style>
+</head>
+<body>
+  
+  <div class="band band--white">
+    <div class="inner band--inner">
+        <div class="row">
+            <div class="col">
+                <h2>Default</h2>
+                <h3>Unordered</h3>
+                <ul class="number-circle-list">
+                    <li class="number-circle-list--list-item">Unordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - third list item</li>
+                </ul>
+                <h3>Ordered</h3>
+                <ol class="number-circle-list">
+                    <li class="number-circle-list--list-item">Ordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - third list item</li>
+                </ol>
+            </div>
+            <div class="col">
+                <h2>Primary Color</h2>
+                <h3>Unordered</h3>
+                <ul class="number-circle-list number-circle-list--primary-color">
+                    <li class="number-circle-list--list-item">Unordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - third list item</li>
+                </ul>
+                <h3>Ordered</h3>
+                <ol class="number-circle-list number-circle-list--primary-color">
+                    <li class="number-circle-list--list-item">Ordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - third list item</li>
+                </ol>
+            </div>
+            <div class="col">
+                <h2>Secondary Color</h2>
+                <h3>Unordered</h3>
+                <ul class="number-circle-list number-circle-list--secondary-color">
+                    <li class="number-circle-list--list-item">Unordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - third list item</li>
+                </ul>
+                <h3>Ordered</h3>
+                <ol class="number-circle-list number-circle-list--secondary-color">
+                    <li class="number-circle-list--list-item">Ordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - third list item</li>
+                </ol>
+            </div>
+            <div class="col">
+                <h2>Tertiary Color</h2>
+                <h3>Unordered</h3>
+                <ul class="number-circle-list number-circle-list--tertiary-color">
+                    <li class="number-circle-list--list-item">Unordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Unordered list - third list item</li>
+                </ul>
+                <h3>Ordered</h3>
+                <ol class="number-circle-list number-circle-list--tertiary-color">
+                    <li class="number-circle-list--list-item">Ordered list - first list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - second list item</li>
+                    <li class="number-circle-list--list-item">Ordered list - third list item</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+```
+
+
+## Counter #7
+
+```
+<ul>
+  <li>First item</li>
+  <li>Second item</li>
+</ul>
+
+
+ul {
+  counter-reset: section;
+  list-style: none;
+}
+
+li {
+  margin: 0 0 10px 0;
+  line-height: 40px;
+}
+
+li:before {
+  content: counter(section);
+  counter-increment: section;
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  margin: 0 20px 0 0;
+  border: 1px solid black;
+  border-radius: 100%;
+  text-align: center;
+}
+```
 
 ## Combinators
 
