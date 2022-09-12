@@ -1,3 +1,76 @@
+## Popup box
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+
+.overlay {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  visibility: hidden;
+  opacity: 0;
+}
+.overlay:target {
+  visibility: visible;
+  opacity: 1;
+}
+
+.popup {
+  margin: 70px auto;
+  padding: 20px;
+  background: #fff;
+  position: relative;
+  width: 70%;
+  border-radius: 10px;
+}
+
+.popup h2 {
+  margin-top: 0;
+}
+.popup .close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.popup .content {
+  max-height: 30%;
+  overflow: auto;
+}
+
+  </style>
+</head>
+<body>
+
+  <h1>Popup/Modal Windows without JavaScript</h1>
+  <a class="button" href="#popup1">Let me Pop up</a>
+
+
+<div id="popup1" class="overlay">
+  <div class="popup">
+    <h2>Here i am</h2>
+    <a class="close" href="#">&times;</a>
+    <div class="content">
+      Thank to pop me out of that button, but now i'm done so you can close this window.
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
+```
+
 ## Fontawesome Icons
 ```
 <!DOCTYPE html>
