@@ -1,3 +1,227 @@
+## Counter #1
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+ol {
+  counter-reset: section;
+  list-style-type: none;
+}
+
+li::before {
+  counter-increment: section;
+  content: counters(section,".") " ";
+}
+</style>
+</head>
+<body>
+
+<ol>
+  <li>item</li>
+  <li>item   
+  <ol>
+    <li>item</li>
+    <li>item</li>
+    <li>item
+    <ol>
+      <li>item</li>
+      <li>item</li>
+      <li>item</li>
+    </ol>
+    </li>
+    <li>item</li>
+  </ol>
+  </li>
+  <li>item</li>
+  <li>item</li>
+</ol>
+
+<ol>
+  <li>item</li>
+  <li>item</li>
+</ol>
+
+</body>
+</html>
+```
+## Counter #2
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  counter-reset: section;
+}
+
+h1 {
+  counter-reset: subsection;
+}
+
+h1::before {
+  counter-increment: section;
+  content: "Section " counter(section) ". ";
+}
+
+h2::before {
+  counter-increment: subsection;
+  content: counter(section) "." counter(subsection) " ";
+}
+</style>
+</head>
+<body>
+
+
+<h1>HTML/CSS Tutorials</h1>
+<h2>HTML</h2>
+<h2>CSS</h2>
+<h2>Bootstrap</h2>
+<h2>W3.CSS</h2>
+
+<h1>Scripting Tutorials</h1>
+<h2>JavaScript</h2>
+<h2>jQuery</h2>
+<h2>React</h2>
+
+<h1>Programming Tutorials</h1>
+<h2>Python</h2>
+<h2>Java</h2>
+<h2>C++</h2>
+
+</body>
+</html>
+```
+## Counter #3
+
+```
+<div class="list-wrap">
+
+  <div class="list">
+    <div>My first item</div>
+    <div>My second item</div>
+    <div>My third item</div>
+  </div>
+  
+</div>
+
+div.list {
+  counter-reset: list-number;
+}
+div.list div:before {
+  counter-increment: list-number;
+  content: counter(list-number);
+  
+  margin-right: 10px;
+  margin-bottom:10px;
+  width:35px;
+  height:35px;
+  display:inline-flex;
+  align-items:center;
+  justify-content: center;
+  font-size:16px;
+  background-color: white;
+  border-radius:50%;
+  color: black;
+  border: 1px solid black;
+}
+```
+## Counter #4
+```
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="utf-8">
+    <title>Introduction to CSS Counters</title>
+    <style>
+      body{
+        font-family: "Calibri";
+      }
+    
+ol {
+  counter-reset: muffins;
+  list-style: none;
+  padding: 0;
+}
+ol li{ 
+  counter-increment: muffins;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+ol li::before {
+  content: "(" counter(muffins) ") ";
+  font-weight: bold;
+}
+</style> 
+
+</head>
+
+  <body>
+
+    <footer>
+      <h1>Footnotes</h1>
+      <ol>
+        <li>Or <i>Lorem ipsum dolor</i></li>
+        <li>Possibly <i>Sdd ipsffum dolor</i></li>
+        <li>Or <i>Dsdf ipsum dolor</i></li>
+      </ol>
+    </footer>
+    
+  </body>
+
+</html>
+```
+## Counter #5
+```
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="utf-8">
+    <title>Introduction to CSS Counters</title>
+<style>
+body {
+  counter-reset: sectionCounter;
+}  
+section {
+  counter-increment: sectionCounter;
+}
+h2::before {
+  content: counter(sectionCounter) ". ";
+}
+</style> 
+
+</head>
+
+  <body>
+    <section>
+      <h2>Ratings</h2>
+      Insert a table with reptile ratings on it...
+    </section>
+
+    <section>
+      <h2>Alligators</h2>
+      Insert facts about alligators here...
+    </section>
+
+    <section>
+      <h2>Turtles</h2>
+      Insert facts about turtles here...
+    </section>
+
+    <section>
+      <h2>Snakes</h2>
+      Insert facts about snakes here...
+    </section>
+  </body>
+
+</html>
+```
+
 ## Combinators
 
 A combinator is something that explains the relationship between the selectors.
