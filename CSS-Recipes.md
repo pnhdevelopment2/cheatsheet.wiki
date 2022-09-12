@@ -215,10 +215,11 @@ a:hover:after {
     <meta charset="utf-8">
     <!-- this is an example from the MDN Layout Cookbook -->
     <title>CSS Cookbook: sticky footer</title>
-
-    <link rel="stylesheet" href="styles.css">
-
     <style>
+
+        * {
+            box-sizing: inherit;
+        }
 
         html {
             height:100%;
@@ -229,14 +230,12 @@ a:hover:after {
             height:100%;
             background-color: #fff;
             color: #333;
-            font: 1.2em / 1.5 Helvetica Neue, Helvetica, Arial, sans-serif;
+            font: 1.2em / 1.5 Helvetica Neue, Helvetica, Arial, sans-serif; /*font-size: 1.2em; line-height:  1.5; */
             padding: 0;
             margin: 0;
         }
 
-        * {
-            box-sizing: inherit;
-        }
+        
 
         section {
             height: 100%
@@ -248,8 +247,7 @@ a:hover:after {
             grid-template-rows: auto 1fr auto;
         }
 
-        .page-header,
-        .page-footer {
+        .page-header, .page-footer {
             background-color: rgb(75, 70, 74);
             color: #fff;
             padding: 20px;
@@ -278,7 +276,6 @@ a:hover:after {
 </body>
 </html>
 ```
-
 
 
 ## Sticky Footer #3
