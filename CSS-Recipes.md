@@ -160,7 +160,7 @@ a:hover:after {
 ```
 
 
-## Sticky Footer
+## Sticky Footer #1
 
 ```
 <!DOCTYPE html>
@@ -171,23 +171,24 @@ a:hover:after {
   <title>Document</title>
   <style>
     body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+    }
 
-header, footer {
-  flex-grow: 0;
-  flex-shrink: 0;
-  flex-basis: auto;
-  background: lightblue;
-}
+    header, footer {
+      flex-grow: 0;
+      flex-shrink: 0;
+      flex-basis: auto;
+      background: lightblue;
+    }
 
-main {
-  flex-grow: 1;
-  flex-shrink: 0;
-  flex-basis: auto;
-}
+    main {
+      flex-grow: 1;
+      flex-shrink: 0;
+      flex-basis: auto;
+    }
   </style>
 </head>
 
