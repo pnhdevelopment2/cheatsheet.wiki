@@ -1,3 +1,227 @@
+## Underline Hover
+```
+<ul>
+  <li><a href="#">About</a></li>
+  <li><a href="#">Portfolio</a></li>
+  <li><a href="#">Blog</a></li>
+  <li><a href="#">Contact</a></li>
+</ul>
+
+body,html {
+  margin: 0;
+  font: bold 14px/1.4 'Open Sans', arial, sans-serif;
+  background: #000;
+}
+ul { 
+  margin: 150px auto 0; 
+  padding: 0; 
+  list-style: none; 
+  display: table;
+  width: 600px;
+  text-align: center;
+}
+li { 
+  display: table-cell; 
+  position: relative; 
+  padding: 15px 0;
+}
+a {
+  color: #fff;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.15em;
+  
+  display: inline-block;
+  padding: 15px 20px;
+  position: relative;
+}
+a:after {    
+  background: none repeat scroll 0 0 transparent;
+  bottom: 0;
+  content: "";
+  display: block;
+  height: 2px;
+  left: 50%;
+  position: absolute;
+  background: #fff;
+  transition: width 0.3s ease 0s, left 0.3s ease 0s;
+  width: 0;
+}
+a:hover:after { 
+  width: 100%; 
+  left: 0; 
+}
+@media screen and (max-height: 300px) {
+	ul {
+		margin-top: 40px;
+	}
+}
+
+```
+
+
+## Sticky Footer
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header, footer {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  background: lightblue;
+}
+
+main {
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+  </style>
+</head>
+
+
+<body>
+  <header><h2>Header</h2></header>
+  <main>
+    <p>Content goes here...</p>
+  </main>
+  <footer><h2>Sticky Footer</h2></footer>
+</body>
+
+
+</html>
+```
+
+## Sticky Footer #2
+```
+<!doctype html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <!-- this is an example from the MDN Layout Cookbook -->
+    <title>CSS Cookbook: sticky footer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+
+        html {
+            height:100%;
+            box-sizing: border-box;
+        }
+
+        body {
+            height:100%;
+            background-color: #fff;
+            color: #333;
+            font: 1.2em / 1.5 Helvetica Neue, Helvetica, Arial, sans-serif;
+            padding: 0;
+            margin: 0;
+        }
+
+        * {
+            box-sizing: inherit;
+        }
+
+        section {
+            height: 100%
+        }
+
+        .wrapper {
+            min-height: 100%;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+        }
+
+        .page-header,
+        .page-footer {
+            background-color: rgb(75, 70, 74);
+            color: #fff;
+            padding: 20px;
+        }
+
+        .page-body {
+            padding: 20px;
+        }
+        
+    </style>
+
+
+
+</head>
+
+<body>
+    <section>
+        <div class="wrapper">
+            <header class="page-header">This is the header</header>
+            <main class="page-body">
+                <p>Main page content here, add more if you want to see the footer push down.</p>
+            </main>
+            <footer class="page-footer">Sticky footer</footer>
+        </div>
+    </section>
+</body>
+</html>
+```
+
+
+
+## Sticky Footer #3
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body {
+    box-sizing: border-box;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+.wrapper {
+    box-sizing: border-box;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.page-header, .page-footer {
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+.page-body {
+    flex-grow: 1;
+}
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+    <header class="page-header">This is the header</header>
+    <main class="page-body">
+        <p>Main page content here, add more if you want to see the footer push down.</p>
+    </main>
+    <footer class="page-footer">Sticky footer</footer>
+</div>
+</body>
+</html>
+```
+
 ## Quotes and Images in Text
 ```
 <!DOCTYPE html>
