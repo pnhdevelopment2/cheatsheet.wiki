@@ -331,23 +331,14 @@ main {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <style>
+    body{
+      margin: 1rem;
+    }
+
     article{
       max-width: 960px;
       margin: auto;
       text-align: justify;
-    }
-
-    h1{
-      margin-left: 60px;
-    }
-    p{
-      margin-left: 60px;
-      margin-right: 60px;
-    }
-
-    img{ 
-      margin-left: 20px; 
-      margin-right: 20px; 
     }
 
     blockquote{
@@ -357,22 +348,40 @@ main {
       text-align: left;
       display: inline-block;
       float: left;
-      margin-left: 20px;
+      margin-left: 0;
       margin-right: 20px;
       color: chocolate;
     }
+
+    @media only screen and (min-width: 960px) {
+      h1{
+          margin-left: 60px;
+        }
+        p{
+          margin-left: 60px;
+          margin-right: 60px;
+        }
+
+      .cat-one{
+        float:left; margin-right: 20px;
+      }
+      .cat-two{
+        float:right; margin-left: 20px;
+      }
+
+    }
+
   </style>
 </head>
 <body>
-  
 
 <article>
   <h1>Hello world</h1>
   <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
-  <img src="http://placekitten.com/200/300" alt="" style="float:left">
+  <img src="http://placekitten.com/200/300" alt="" class="cat-one">
   <p>Lorem ipsum dolor, sit ames officia id placeat consequuntur, voluptates!</p>
   <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
-  <img src="http://placekitten.com/400/200" alt="" style="float:right">
+  <img src="http://placekitten.com/400/200" alt="" class="cat-two">
   <p>Lorem ipsum dolorexercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
   <p>Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Porro libero mollitia quam quis maiores dolores quo molestias exercitationem repudiandae totam ex aut laborum optio perferendis officia id placeat consequuntur, voluptates!</p>
   <blockquote>
