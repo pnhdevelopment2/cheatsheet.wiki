@@ -868,3 +868,58 @@ li::before {
 </body>
 </html>
 ```
+## Reveal link icon on hover
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+a{ 
+  font-family: 'Calibri';
+  font-size: 1.3rem;
+  border: 3px solid salmon;
+  background: white;
+  text-decoration: none;
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+  width: 76px;
+  transition: 0.3s;
+  color: salmon;
+  padding: 0.5rem 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.icon{
+  opacity: 0;
+  transition: 0.4s;
+}
+
+a:hover{
+  width: 97px;
+}
+a:hover .icon{
+  opacity: 1;
+}
+
+
+  </style>
+</head>
+<body>
+  
+<a href="#">
+  <span>Say Hello </span>
+  <span class="icon">&#9829;</span>
+</a>
+
+</body>
+</html>
+```
