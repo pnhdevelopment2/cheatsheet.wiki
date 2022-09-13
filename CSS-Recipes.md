@@ -718,3 +718,153 @@ You can have different stylesheets for different media, like this:
 </body>
 </html>
 ```
+
+## Dot points using '::before'
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+ul{
+  list-style-type: none;
+  padding: 0;
+}
+li::before {
+  content: "»";
+  color: red;
+  padding-right: 0.5rem;
+}
+  </style>
+</head>
+<body>
+  
+  <ul>
+    <li>Home</li>
+    <li>About Us</li>
+    <li>Read More</li>
+    <li>Contact Us</li>
+  </ul>
+</body>
+</html>
+```
+
+## Simple menu
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    ul{
+      list-style-type: none;
+      padding-left: 0;
+      width:  200px;
+      display: block;
+      float: right;
+          
+    }
+    ul li{
+      border-left: 2px solid lightgray;
+      padding: 0.5rem;
+    }
+    ul li:hover{
+      border-left: 2px solid black;
+      background: lightgray;
+      cursor: pointer;
+    }
+    ul li.active{
+      border-left: 2px solid black;
+      background: lightgray; 
+    }
+  </style>  
+</head>
+<body>
+
+<ul>
+  <li>Try it</li>
+  <li class="active">Syntax</li>
+  <li>Examples</li>
+  <li>See also</li>
+</ul>
+
+</body>
+</html>
+```
+
+## Flexbox side menu
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+  <title>Document</title>
+  <style>
+    body{
+      margin: 0;
+    }
+    .sidebar{
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      width: 200px;
+      background-color: bisque;
+    }
+    
+    .sidebar__logo{
+      text-align: center;
+    }
+    .sidebar__nav{
+      flex-grow: 1;
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar__nav li{
+      margin-left: 1rem;
+    }
+
+    .sidebar__nav li i{
+      color: lightseagreen;
+      margin-right: 0.4rem;
+    }
+    
+
+
+    .sidebar__profile{
+      text-align: center;
+    }
+    .sidebar__profile img{
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+<!--Sidebar Component-->
+<div class="sidebar">
+    <div class="sidebar__logo">
+        <h3> Sidebar </h3>
+    </div>
+    <ul class="sidebar__nav">
+        <li><i class="fa-solid fa-list"></i> Home </li>
+        <li><i class="fa fa-university"></i> About Me</li>
+        <li><i class="fa fa-area-chart"></i> Contact Me</li>
+    </ul>
+    <div class="sidebar__profile">
+        <img src="http://placekitten.com/75/75" alt="Profile Photo">
+        <h4>Gina Rinehart</h4>
+    </div>
+</div>
+
+</body>
+</html>
+```
