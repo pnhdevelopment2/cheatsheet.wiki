@@ -478,8 +478,7 @@ article p:first-child::first-letter {
 </body>
 </html>
 ```
-
-## Good looking table
+## Good looking table (with responsive design)
 
 ```
 <!DOCTYPE html>
@@ -495,24 +494,37 @@ article p:first-child::first-letter {
     font-family: 'Calibri';
   }
 
-  table{
+  #table-wrapper{
+    overflow-x:auto;
+  }
+
+  #table-wrapper table{
     text-align: left;
     border-collapse: collapse;
     font-size: 0.8rem;
     line-height: 1.6;
   }
 
-  tr:first-child {
+  #table-wrapper tr:first-child {
     border-bottom: 3px solid;
     font-size: 1rem;
   }
 
-  tr {
+  #table-wrapper tr {
     border-bottom: 1px solid;
   }
 
-  td{
+  #table-wrapper td{
       padding-right: 3rem;
+  }
+
+  #table-wrapper h1{
+    font-size: 1.5rem;
+    margin-bottom: 0.1rem;
+  }
+
+  #table-wrapper p{
+    font-size: 0.6rem;
   }
 
   </style>
@@ -520,35 +532,47 @@ article p:first-child::first-letter {
 </head>
 <body>
 
-<h1 style="font-size: 1.5rem; margin-bottom: 0.1rem;">An Example of A Table</h1>
-<table>
-  <tr>
-    <th>Company</th>
-    <th>Contact</th>
-    <th>Country</th>
-  </tr>
-  <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
-  </tr>
-  <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
-    <td>Mexico</td>
-  </tr>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiis sit placeat corporis, vitae! Culpa, nihil aut sapiente, voluptas commodi esse veniam enim eius dolor.ditiis sit placeat corporis, vitae! Culpa, nihil aut sapiente, voluptas commodi esse veniam enim eius dolor</p>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiis Lorem ipsum dolor sit amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiis sit placeat corporis, Lorem ipsum dolor sit amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiisvitae! Culpa, nihil aut sapiente, voluptas commodi esse veniam enim eius dolor.</p>
+
+<h1>An Example of A Table</h1>
+<div id="table-wrapper">
+  <table>
     <tr>
-    <td>Some Scam</td>
-    <td>Mr Gilespe</td>
-    <td>Australia</td>
-  </tr>
-</table>
-<p style="font-size: 0.6rem;"><i>Source:</i> Commonwealth Government of Australia, 2019</p>
+      <th>Company</th>
+      <th>Revenue</th>
+      <th>Contact</th>
+      <th>Country</th>
+    </tr>
+    <tr>
+      <td>Alfreds Futterkiste</td>
+      <td>$12,500,000</td>
+      <td>Maria Anders</td>
+      <td>Germany</td>
+    </tr>
+    <tr>
+      <td>Centro comercial Moctezuma</td>
+      <td>$7,500,000</td>
+      <td>Francisco Chang</td>
+      <td>Mexico</td>
+    </tr>
+      <tr>
+      <td>Some Scam</td>
+      <td>$17,500,000</td>
+      <td>Mr Gilespe</td>
+      <td>Australia</td>
+    </tr>
+  </table>
+  <p><i>Source:</i> Commonwealth of Australia, 2019</p>
+</div>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiis sit placeat corporis, vitae! Culpa, nihil aut sapiente, voluptas commodi esse veniam enim eius dolor. dolor sit amet consectetur adipisicing, elit. Tempora, amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiis sit placeat corporis, vi</p>
+<p>um dolor sit amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiis sit placeat corporis, vitae! Culpa, nihil aut sapiente, voluptas commodi esse veniam enim eius dolor. dolor sit amet conseLorem ipsum dolor sit amet consectetur adipisicing, elit. Tempora, ex! Odio labore, numquam ipsum blanditiis sit placeat corporis, vitae! Culpa, nihil aut sapiente, voluptas commodi esse veniam enim eius dolor.</p>
 
 </body>
 </html>
-
 ```
+
 ## Image background while lazy-loading 
 
 ```
