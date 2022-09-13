@@ -619,3 +619,102 @@ You can have different stylesheets for different media, like this:
 <link rel="stylesheet" media="screen and (max-width: 600px)" href="smallscreen.css">
 ```
 
+## Image Tiles
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+
+  body{
+    font-family: 'Calibri';
+  }
+  section{
+    column-count: 3;
+    max-width: 1080px;
+    margin: auto;
+  }
+
+  @media (max-width: 650px) {
+      section{
+        column-count: 2;
+      }
+    }
+
+  .wrapper{
+    width: 100%;
+    max-width: 600px;
+    background: #F8F8F8;
+    position: relative; 
+    break-inside: avoid-column;
+    margin-bottom: 1rem;
+    display: block;
+    text-decoration: none;
+    color: black;
+  }
+  .inner-wrapper{
+    padding-bottom: calc(900% / 16);
+  }
+  .inner-wrapper span{
+    position: absolute;
+    bottom: 0.3rem;
+    margin: 0.3rem 1rem;
+  }
+  .wrapper img{
+     position: absolute; 
+     opacity: 0; 
+     width: 100%; 
+     transition: 0.2s;
+  }
+  .wrapper:hover img{
+    opacity: 1; 
+  }
+  h1, p{
+    margin: 0;
+  }
+  </style>
+</head>
+<body>
+
+<section>
+  
+  <a href="#" class="wrapper" style="background: red;">
+    <div class="inner-wrapper">
+      <img src="https://loremflickr.com/600/338" alt="">
+      <span>
+        <h1>Sample Title</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur...</p>
+      </span>
+    </div>
+  </a>
+
+  <a href="#" class="wrapper" style="background: orange;">
+    <div class="inner-wrapper">
+      <img src="https://loremflickr.com/900/507" alt="">
+      <span>
+        <h1>Another Title</h1>
+        <p>Lorem ipsum dolor sit amet, dolor consectetur...</p>
+      </span>
+    </div>
+  </a>
+
+  <a href="#" class="wrapper" style="background: #fbf85c;">
+    <div class="inner-wrapper">
+      <img src="https://loremflickr.com/720/406" alt="">
+      <span>
+        <h1>Third Title</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur...</p>
+      </span>
+    </div>
+  </a>
+
+</section>
+
+</body>
+</html>
+```
