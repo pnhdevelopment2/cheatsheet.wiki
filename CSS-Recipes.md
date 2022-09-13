@@ -190,7 +190,7 @@ ul.breadcrumb li a {
 </html>
 ```
 
-## Stylish First Letter
+## Stylish first letter
 
 ```
 <!DOCTYPE html>
@@ -232,7 +232,7 @@ article p:first-child::first-letter {
 </html>
 ```
 
-## Columns of Lazy-loaded posts
+## Columns of lazy-loaded posts
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -587,7 +587,7 @@ article p:first-child::first-letter {
 </html>
 ```
 
-## Different Stylesheets for Different Media
+## Different stylesheets for different Media
 
 You can have different stylesheets for different media, like this:
 ```
