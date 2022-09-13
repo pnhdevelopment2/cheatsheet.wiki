@@ -1337,6 +1337,7 @@ article p:first-child::first-letter {
     }
     ul{
       padding: 0;
+      line-height: 1.9;
     }
     ul li{ 
       display: inline-block; 
@@ -1355,9 +1356,18 @@ article p:first-child::first-letter {
 <body>
   
   <ul>
-    <li><a href="#">Home</a></li>
-    <li><a href="#">About</a></li>
-    <li><a href="#">Contact</a></li>
+    <li><a href="#">Contact Us</a></li>
+    <li><a href="#">Emergency Help</a></li>
+    <li><a href="#">Right to Information</a></li>
+    <li><a href="#">Copyright</a></li>
+    <li><a href="#">Privacy</a></li>
+    <li><a href="#">DisclaimerComplaints</a></li>
+    <li><a href="#">Unit Accessibility</a></li>
+    <li><a href="#">Feedback</a></li>
+    <li><a href="#">Compliance</a></li>
+    <li><a href="#">Program</a></li>
+    <li><a href="#">Admissions</a></li>
+    <li><a href="#">Transparency</a></li>
   </ul>
   
   
