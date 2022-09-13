@@ -1189,7 +1189,7 @@ article p:first-child::first-letter {
       margin: auto;
     }
 
-    @media (max-width: 700px) {
+    @media (max-width: 650px) {
       section{
         column-count: 1;
       }
@@ -1205,7 +1205,7 @@ article p:first-child::first-letter {
 
     .img-wrapper{
       width: 100%; 
-      max-width: 600px; 
+      max-width: 650px; 
       background: #F8F8F8; 
       position: relative;
     }
