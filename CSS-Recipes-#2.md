@@ -924,3 +924,10 @@ For example: ```div + p { background-color: yellow; }``` will select the ```<p>`
 @namespace
 ```
 The above are called at-rules.
+
+## CSS Selectors
+```
+input[type=text] //select <input type="text">  tags
+a[target=_blank]  //select <a target="_blank"> tags
+[class*="test"]  //select all elements of class "test"
+```
