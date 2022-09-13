@@ -587,3 +587,11 @@ article p:first-child::first-letter {
 </html>
 ```
 
+## Different Stylesheets for Different Media
+
+You can have different stylesheets for different media, like this:
+```
+<link rel="stylesheet" media="screen and (min-width: 900px)" href="widescreen.css">
+<link rel="stylesheet" media="screen and (max-width: 600px)" href="smallscreen.css">
+```
+
