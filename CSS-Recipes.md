@@ -924,7 +924,7 @@ a:hover .icon{
 </html>
 ```
 
-## Responsive Columns of Posts
+## Responsive columns of posts
 
 ```
 <!DOCTYPE html>
