@@ -1,0 +1,5 @@
+- https://www.nobledesktop.com/shortcuts/photoshopcc2017/pc
+- https://helpx.adobe.com/au/photoshop/using/default-keyboard-shortcuts.html
+- https://www.creativebloq.com/photoshop/photoshop-shortcuts-1012966
+- https://makeawebsitehub.com/adobe-photoshop-keyboard-shortcuts/
+- https://photoshoptrainingchannel.com/photoshop-keyboard-shortcuts/
