@@ -949,7 +949,7 @@ For example: ```div.container > p {  font-size: 20px; }``` will only target ```<
 For example: ```div + p { background-color: yellow; }``` will select the ```<p>``` tag that is directly next to the div (and not at a higher or lower nesting than that div)
 
 * General Sibling Selector (~)
-For example: ```div + p { background-color: yellow; }``` will select the ```<p>``` tags that come AFTER the div (and not at a higher or lower nesting than that div)
+For example: ```div ~ p { background-color: yellow; }``` will select all the <p> tags that come AFTER the div (and not at a higher or lower nesting than that div)
 
 ## '@' symbol in CSS
 
