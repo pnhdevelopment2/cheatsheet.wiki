@@ -4,6 +4,63 @@
 - http://cssgridgarden.com/
 - https://gridbyexample.com/
 - https://gridbyexample.com/learn/
+- https://cssgrid-generator.netlify.app/
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 0.3rem;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+    /*.parent div { width: 100%; }*/
+.div1 { grid-area: 1 / 1 / 2 / 3; }
+.div2 { grid-area: 1 / 3 / 3 / 4; }
+.div3 { grid-area: 3 / 2 / 4 / 4; }
+.div4 { grid-area: 2 / 1 / 4 / 2; }
+.div5 { grid-area: 2 / 2 / 3 / 3; }
+
+img{ width:100%; height: 100% }
+  </style>
+</head>
+<body>
+ 
+ <div class="parent">
+    <div class="div1">
+        <img src="http://placekitten.com/600/300" alt="">
+    </div>
+   
+    <div class="div2">
+        <img src="http://placekitten.com/200/400" alt="">
+    </div>
+   
+    <div class="div3">
+        <img src="http://placekitten.com/400/200" alt="">
+    </div>
+   
+    <div class="div4">
+        <img src="http://placekitten.com/250/500" alt="">
+    </div>
+   
+    <div class="div5">
+        <img src="http://placekitten.com/200/200" alt="">
+    </div>   
+</div> 
+
+</body>
+</html>
+```
 
 ## Learn CSS variables
 
