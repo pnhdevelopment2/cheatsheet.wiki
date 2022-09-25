@@ -1,0 +1,307 @@
+## Always use local variables (never global) and declare them at the top of the script
+
+- Always Declare Local Variables: Local variables must be declared with the var, the let, or the const keyword, otherwise they will become global variables. 
+- Strict mode does not allow undeclared variables.
+
+
+## Work with integers, never decimals
+
+All numbers in JavaScript are stored as 64-bits Floating point numbers (Floats). But all programming languages, including JavaScript, have difficulties with precise floating point values.
+
+```
+let x = 0.1;
+let y = 0.2;
+let z = x + y // the result in z will not be 0.3 
+```
+Fixed by:
+```
+let z = (x * 10 + y * 10) / 10; // z will be 0.3 
+
+```
+
+## Undefined is Not Null
+
+Therefore, to test if an object is empty, do this:
+```
+if (typeof myObj !== "undefined" && myObj !== null)  
+```
+
+Puts all js scripts at bottom of page
+Putting your scripts at the bottom of the page (between ```<body>``` and ```<html>```) lets the browser load the page first.
+
+While a script is downloading, the browser will not start any other downloads. In addition all parsing and rendering activity might be blocked.
+
+
+
+## Javascript loops
+
+### For loop
+```
+for (i = 0; i < 5; i++) {
+  console.log(i)
+}
+```
+```
+let n = 2;
+for (; n < 5; n++) {
+  console.log(n)
+}
+```
+```
+let i = 0;
+for (; i < 5; ) {
+	console.log(i)	
+	i++
+} 
+```
+
+### For-in Loop
+Loops through the properties of an Object
+
+```
+const person = {fname:"John", lname:"Doe", age:25};
+for (key in object) {
+  // code block to be executed
+}
+```
+```
+for (x in person) {
+  console.log(person[x])
+} 
+```
+```
+for (variable in array) {
+  // code block to be executed
+}
+```
+
+```
+const numbers = [45, 4, 9, 16, 25];
+
+for (x in numbers) {
+  console.log(numbers[x])
+}
+```
+
+When index order is important, it is better to use a for loop, a for-of loop, or Array.forEach() instead of a for-in loop
+
+### Array.forEach()
+
+The forEach() method calls a function (a callback function) once for each array element.
+
+```
+const numbers = [45, 4, 9, 16, 25];
+numbers.forEach(myFunction);
+function myFunction(value, index, array) {
+  console.log(value)
+  console.log(index)
+  console.log(array)
+}
+```
+
+## For-of loop
+
+A for-of loop loops through the values of an iterable object, such as Arrays, Strings, Maps and NodeLists.
+```
+for (variable of iterable) {
+  // code block to be executed
+}
+```
+```
+const cars = ["BMW", "Volvo", "Mini"]
+for (x of cars) {
+  console.log(x)
+}
+```
+```
+let language = "JavaScript"
+for (x of language) {
+	console.log(x)
+}
+```
+
+### While loop
+```
+while (condition) {
+  // code block to be executed
+}
+```
+```
+while (i < 10) {
+  console.log(i)
+  i++ // If you forget to increase the variable used in the condition, the loop will never end. This will crash your browser.
+}
+```
+The while loop loops through a block of code as long as a specified condition is true.
+
+### do while loop
+
+do while loop is a variant of the while loop. This loop will alway execute the code block once, before checking if the condition is true, then it will repeat the loop as long as the condition is true.
+```
+do {
+  text += "The number is " + i;
+  i++;
+}
+while (i < 10); 
+```
+```
+const cars = ["BMW", "Volvo", "Saab", "Ford"];
+let i = 0;
+let text = "";
+
+while (cars[i]) {
+  text += cars[i];
+  i++;
+}
+```
+
+In summary:
+-- while loop – The condition is checked before each iteration.
+-- do..while loop – The condition is checked after each iteration.
+-- for (;;) loop– The condition is checked before each iteration, additional settings available.
+
+
+###  How do decide between a for loop or a while loop
+
+- Use a for loop when you know how many times the loop should run. 
+- Use a while loop when you do not know how many times the loop should run. 
+- Use a while loop if you want the loop to break based on a condition other than the number of times it runs.
+
+Use a for loop:
+- to iterate over an array.
+- when you know the loop should execute n times.
+
+Use a while loop:
+- for reading a file into a variable,
+- when asking for user input,
+- when the increment value is nonstandard.
+
+
+## .map() method
+
+map() calls a function once for each element in an array.
+
+```
+const numbers = [4, 9, 16, 25];
+const newArr = numbers.map(Math.sqrt)
+
+const numbers = [65, 44, 12, 4];
+const newArr = numbers.map(myFunction)
+
+function myFunction(num) {
+  return num * 10;
+}
+
+const persons = [
+  {firstname : "Malcom", lastname: "Reynolds"},
+  {firstname : "Kaylee", lastname: "Frye"},
+  {firstname : "Jayne", lastname: "Cobb"}
+];
+
+persons.map(getFullName);
+
+function getFullName(item) {
+  return [item.firstname,item.lastname].join(" ");
+}
+```
+
+```
+const materials = [
+  'Hydrogen',
+  'Helium',
+  'Lithium',
+  'Beryllium'
+];
+
+console.log(materials.map(material => material.length));
+// expected output: Array [8, 6, 7, 9]
+```
+
+## Arrow functions vs. traditional functions
+
+There are two main differences between an arrow function and a traditional function.
+
+- First, in the arrow function, the this, arguments, super, new.target are lexical. It means that the arrow function uses these variables (or constructs) from the enclosing lexical scope.
+- Second, an arrow function cannot be used as a function constructor. If you use the new keyword to create a new object from an arrow function, you will get an error.
+
+There are differences between arrow functions and traditional functions, as well as some limitations:
+- Arrow functions don't have their own bindings to this, arguments or super, and should not be used as methods.
+- Arrow functions don't have access to the new.target keyword.
+- Arrow functions aren't suitable for call, apply and bind methods, which generally rely on establishing a scope.
+- Arrow functions cannot be used as constructors.
+- Arrow functions cannot use yield, within its body.
+
+
+```
+let age = prompt("What is your age?", 18);
+
+let welcome = (age < 18) ?
+  () => alert('Hello!') :
+  () => alert("Greetings!");
+
+welcome();
+```
+
+Arrow functions allow us to write shorter function syntax:
+```
+hello = function() { return "Hello World!" } 
+```
+becomes
+```
+hello = () => { return "Hello World!" }
+```
+Also, we can have  
+```
+hello = (param) => {
+  return "Hello " + param + "!";
+}
+```
+
+````
+hello1 = function() {
+  console.log(this)
+}
+//hello1() //logs 'Window' Object, because the 'Window' Object called the function
+
+hello2 = () => {
+  console.log(this)
+}
+hello2() //logs 'Window' Object, because the 'Window' Object owns the function
+```
+
+
+## Closures
+
+Variables created without a declaration keyword (var, let, or const) are always global, even if they are created inside a function.
+
+
+function myFunction() {
+  let a = 4; //a is in the local scope
+  return a * a;
+}
+
+let a = 4; //a is in the global scope
+function myFunction() {
+  return a * a;
+}
+
+A closure is a function that has access to the parent scope, even when the parent function has closed.
+```
+const add = (function () {
+  let counter = 0;
+  return function () {
+    counter += 1; console.log(counter); 
+  }
+})();
+
+add();
+add();
+add();
+```
+This is called a JavaScript closure. It makes it possible for a function to have "private" variables.
+
+The counter is protected by the scope of the anonymous function, and can only be changed using the add function.
+
+
+
+
