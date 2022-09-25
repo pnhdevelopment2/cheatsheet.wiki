@@ -964,9 +964,11 @@ For example: ```div + p { background-color: yellow; }``` will select the ```<p>`
 ```
 The above are called at-rules.
 
-## CSS Selectors
-```
-input[type=text] //select <input type="text">  tags
-a[target=_blank]  //select <a target="_blank"> tags
-[class*="test"]  //select all elements of class "test"
-```
+## Some CSS Selectors
+- ```[attribute*=value]``` Example: ```a[href*="w3schools"]``` Action: Selects every <a> element whose href attribute value contains the substring "w3schools"
+- ```[attribute=value]```  Example: ```[target=_blank]```      Action: Selects all elements with target="_blank"
+- ```[attribute~=value]``` Example: ```[title~=flower]```      Action: Selects all elements with a title attribute containing the word "flower"
+- ```[attribute|=value]``` Example: ```[lang|=en]```           Action: Selects all elements with a lang attribute value equal to "en" or starting with "en-"
+- ```[attribute^=value]``` Example: ```a[href^="https"]```     Action: Selects every <a> element whose href attribute value begins with "https"
+- ```[attribute$=value]``` Example: ```a[href$=".pdf"]```      Action: Selects every <a> element whose href attribute value ends with ".pdf"
+
