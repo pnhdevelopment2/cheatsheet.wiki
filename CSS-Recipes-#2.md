@@ -355,22 +355,30 @@ a:hover:after {
       font-size: 1.5rem;
       width: 12rem;
       text-align: left;
-      display: inline-block;
-      float: left;
-      margin-left: 0;
-      margin-right: 20px;
       color: chocolate;
+      display: block;
+    	margin: auto;
+    }
+    img{
+    	display: block;
+    	margin: auto;
     }
 
     @media only screen and (min-width: 960px) {
       h1{
-          margin-left: 60px;
-        }
-        p{
-          margin-left: 60px;
-          margin-right: 60px;
-        }
-
+        margin-left: 60px;
+      }
+      p{
+        margin-left: 60px;
+        margin-right: 60px;
+      }
+      blockquote{
+	    	text-align: left;
+	      display: inline-block;
+	      float: left;
+	      margin-left: 0;
+      	margin-right: 20px;
+	    }
       .cat-one{
         float:left; margin-right: 20px;
       }
