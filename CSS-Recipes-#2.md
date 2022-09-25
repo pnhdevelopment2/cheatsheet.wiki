@@ -954,15 +954,21 @@ For example: ```div + p { background-color: yellow; }``` will select the ```<p>`
 ## '@' symbol in CSS
 
 @ is used to define a rule.
-```
-@import
-@page
-@media
-@font-face
-@charset
-@namespace
-```
-The above are called at-rules.
+
+- @import
+ * ``` @import "navigation.css"; /* Using a string */ ```
+ * ``` @import url("navigation.css"); /* Using a url */ ```
+ * ``` @import "printstyle.css" print;  /* Import the "printstyle.css" style sheet ONLY if the media is print */ ```
+ * ``` @import "mobstyle.css" screen and (max-width: 768px); //Import the "mobstyle.css" style sheet ONLY if the media is screen and the viewport is maximum 768 pixels```
+
+The above is an at-rule. Other at-rules include:
+- @page
+- @media
+- @font-face
+- @charset
+- @namespace
+
+
 
 ## Some CSS Selectors
 - ```[attribute*=value]``` Example: ```a[href*="w3schools"]``` Action: Selects every <a> element whose href attribute value contains the substring "w3schools"
