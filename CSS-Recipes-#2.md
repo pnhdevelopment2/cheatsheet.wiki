@@ -100,14 +100,13 @@
 
 ## Underline Hover
 ```
-<ul>
-  <li><a href="#">About</a></li>
-  <li><a href="#">Portfolio</a></li>
-  <li><a href="#">Blog</a></li>
-  <li><a href="#">Contact</a></li>
-</ul>
-
-body,html {
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+  body,html {
   margin: 0;
   font: bold 14px/1.4 'Open Sans', arial, sans-serif;
   background: #000;
@@ -156,7 +155,19 @@ a:hover:after {
 		margin-top: 40px;
 	}
 }
-
+  </style>
+</head>
+<body>
+  
+<ul>
+  <li><a href="#">About</a></li>
+  <li><a href="#">Portfolio</a></li>
+  <li><a href="#">Blog</a></li>
+  <li><a href="#">Contact</a></li>
+</ul>
+  
+</body>
+</html>
 ```
 
 
