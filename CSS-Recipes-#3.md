@@ -62,6 +62,78 @@ img{ width:100%; height: 100% }
 </html>
 ```
 
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+
+@media only screen and (min-width: 600px) {
+  .parent{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 0.3rem;
+  }
+}
+    
+.parent {
+  font-family: 'Calibri';
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+}
+    .parent div{   padding-bottom: 0.5rem;   }
+    
+h1, p{     padding: 0rem 1rem; }
+    
+.div1 { grid-area: 1 / 1 / 2 / 3; background-color: #87cefa; }
+.div2 { grid-area: 1 / 3 / 3 / 4; background-color: #77b5fe; }
+.div3 { grid-area: 3 / 2 / 4 / 4; background-color: #7cb9e8; }
+.div4 { grid-area: 2 / 1 / 4 / 2; background-color: #1e90ff; }
+.div5 { grid-area: 2 / 2 / 3 / 3; background-color: #4997d0; }
+
+
+  </style>
+</head>
+<body>
+ 
+ <div class="parent">
+    <div class="div1">
+      <h1>Div One</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores eos, maiores cumque consequuntur nulla facilis accusamus tempore voluptatum quis laborum magnam id numquam illo molestias quisquam ipsam dolorum hic repellat.</p>
+    </div>
+   
+    <div class="div2">
+      <h1>Div Two</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores eos, maiores cumque consequuntur nulla facilis accusamus tempore voluptatum quis laborum magnam id numquam illo molestias quisquam ipsam dolorum hic repellat.</p>
+    </div>
+   
+    <div class="div3">
+      <h1>Div Three</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores eos, maiores cumque consequuntur nulla facilis accusamus tempore voluptatum quis laborum magnam id numquam illo molestias quisquam ipsam dolorum hic repellat.</p>
+ 
+    </div>
+   
+    <div class="div4">
+      <h1>Div Four</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores eos, maiores cumque consequuntur nulla facilis accusamus tempore voluptatum quis laborum magnam id numquam illo molestias quisquam ipsam dolorum hic repellat.</p>
+ 
+    </div>
+   
+    <div class="div5">
+      <h1>Div Five </h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores eos, maiores cumque consequuntur nulla facilis accusamus tempore voluptatum quis laborum magnam id numquam illo molestias quisquam ipsam dolorum hic repellat.</p>
+    </div>   
+</div> 
+
+</body>
+</html>
+```
+
 ## Learn CSS variables
 
 - https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables
