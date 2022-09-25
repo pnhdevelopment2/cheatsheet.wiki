@@ -195,15 +195,13 @@ request.send(null);
 
 ## Pure Javascript popup windows
 ```
-<button class="trigger">Click here to trigger the modal!</button>
-<div class="modal">
-    <div class="modal-content">
-        <span class="close-button">×</span>
-        <h1>Hello, I am a modal!</h1>
-    </div>
-</div>
-
-<style>
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
 .modal {
     position: fixed;
     left: 0;
@@ -245,8 +243,17 @@ request.send(null);
     transition: visibility 0s linear 0s, opacity 0.25s 0s, transform 0.25s;
 }
 </style>
-
-<script>
+</head>
+<body>
+<button class="trigger">Click here to trigger the modal!</button>
+<div class="modal">
+    <div class="modal-content">
+        <span class="close-button">×</span>
+        <h1>Hello, I am a modal!</h1>
+    </div>
+</div>
+</body>
+  <script>
 var modal = document.querySelector(".modal");
 var trigger = document.querySelector(".trigger");
 var closeButton = document.querySelector(".close-button");
@@ -265,7 +272,9 @@ trigger.addEventListener("click", toggleModal);
 closeButton.addEventListener("click", toggleModal);
 window.addEventListener("click", windowOnClick);
   
-</script>
+  </script>
+</html>
+
 ```
 
 ## Slide in images as you scroll down
