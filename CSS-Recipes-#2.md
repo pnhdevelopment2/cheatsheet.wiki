@@ -513,17 +513,13 @@ h2::before {
 ## Counter #3
 
 ```
-<div class="list-wrap">
-
-  <div class="list">
-    <div>My first item</div>
-    <div>My second item</div>
-    <div>My third item</div>
-  </div>
-  
-</div>
-
-div.list {
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+  div.list {
   counter-reset: list-number;
 }
 div.list div:before {
@@ -543,6 +539,20 @@ div.list div:before {
   color: black;
   border: 1px solid black;
 }
+  </style>
+</head>
+<body>
+  
+<div class="list-wrap">
+  <div class="list">
+    <div>My first item</div>
+    <div>My second item</div>
+    <div>My third item</div>
+  </div>
+</div>
+ 
+</body>
+</html>
 ```
 ## Counter #4
 ```
@@ -558,18 +568,18 @@ div.list div:before {
       }
     
 ol {
-  counter-reset: muffins;
+  counter-reset: footnote;
   list-style: none;
   padding: 0;
 }
 ol li{ 
-  counter-increment: muffins;
+  counter-increment: footnote;
   display: inline-block;
   margin-right: 0.5rem;
 }
 
 ol li::before {
-  content: "(" counter(muffins) ") ";
+  content: "(" counter(footnote) ") ";
   font-weight: bold;
 }
 </style> 
@@ -776,12 +786,13 @@ h2::before {
 ## Counter #7
 
 ```
-<ul>
-  <li>First item</li>
-  <li>Second item</li>
-</ul>
-
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+  
 ul {
   counter-reset: section;
   list-style: none;
@@ -803,6 +814,15 @@ li:before {
   border-radius: 100%;
   text-align: center;
 }
+  </style>
+</head>
+<body>
+  <ul>
+    <li>First item</li>
+    <li>Second item</li>
+  </ul>
+</body>
+</html>
 ```
 
 ## Counter #8
