@@ -536,13 +536,6 @@ background-size: 100%;
 - https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Backgrounds_and_Borders/Scaling_background_images
 - https://www.lifewire.com/stretch-background-image-3466979
 
-## Grid system with flexbox
-
-- https://philipwalton.github.io/solved-by-flexbox/demos/holy-grail/
-- https://philipwalton.github.io/solved-by-flexbox/demos/input-add-ons/
-- https://philipwalton.github.io/solved-by-flexbox/demos/media-object/
-- https://philipwalton.github.io/solved-by-flexbox/demos/vertical-centering/
-
 ## Loading images as backgrounds
 ```
 img {
@@ -811,5 +804,10 @@ ul li{
 </body>
 </html>
 ```
+## Grid system with flexbox
 
+- https://philipwalton.github.io/solved-by-flexbox/demos/holy-grail/
+- https://philipwalton.github.io/solved-by-flexbox/demos/input-add-ons/
+- https://philipwalton.github.io/solved-by-flexbox/demos/media-object/
+- https://philipwalton.github.io/solved-by-flexbox/demos/vertical-centering/
 
