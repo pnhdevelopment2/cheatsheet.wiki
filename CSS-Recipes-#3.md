@@ -741,6 +741,8 @@ img {
 
 ## Some Flexbox examples
 
+### Horizontally spread items evenly 
+
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -773,36 +775,7 @@ ul li{
 </html>
 ```
 
-```
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Document</title>
-  <style>
-  ul {
-  list-style-type: none;
-  display: flex;
-}
-
-li {
-  background: lightblue;
-  border: 1px solid blue;
-  width: 100%;
-}
-  </style>
-</head>
-<body>
-  
-<ul>
-  <li>I am small</li>
-  <li>I have more content than the very small item.</li>
-  <li>I have lots of content. So much content that I don't know where it is all going to go. I'm glad that CSS is pretty good at dealing with situations where we end up with more words than expected!</li>
-</ul>
-  
-</body>
-</html>
-```
+### Centering item vertically and horizontally in container
 
 ```
 <!DOCTYPE html>
@@ -838,3 +811,5 @@ li {
 </body>
 </html>
 ```
+
+
