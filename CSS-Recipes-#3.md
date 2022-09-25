@@ -134,10 +134,89 @@ h1, p{     padding: 0rem 1rem; }
 </html>
 ```
 
-## Learn CSS variables
+## CSS Variables [var()]
 
-- https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables
-- https://www.w3schools.com/css/css3_variables.asp
+Custom property names are case sensitive — --my-color will be treated as a separate custom property to --My-color.
+
+CSS variables can have a global or local scope.
+
+- To create a variable with global scope, declare it inside the :root selector. The :root selector matches the document's root element.
+- To create a variable with local scope, declare it inside the selector that is going to use it.
+
+Global scope example:
+```
+:root {
+  --blue: #1e90ff;
+  --white: #ffffff;
+}
+
+body { background-color: var(--blue); }
+
+h2 { border-bottom: 2px solid var(--blue); }
+
+.container {
+  color: var(--blue);
+  background-color: var(--white);
+  padding: 15px;
+}
+
+button {
+  background-color: var(--white);
+  color: var(--blue);
+  border: 1px solid var(--blue);
+  padding: 5px;
+}
+```
+
+Local scope example:
+
+```
+header{
+  --yellow: #ffff66;
+}
+
+ul{
+	background-color: var(--yellow);
+}
+```
+
+### Using CSS variables with responsive design
+```
+:root {
+  --font-size-small: 1.2em;
+  --font-size-large: 2em;            
+}
+.example {
+  font-size: var(--font-size-small);
+}
+@media screen and (min-width: 800px) {
+  .example {
+    font-size: var(--font-size-large);
+  }
+}
+```
+```
+.example {
+  --example-font-size: 1.2em;
+}
+@media screen and (min-width: 800px) {                             
+  .example {
+    --example-font-size: 2em;            
+  }
+}
+```
+### Using Javascript to change the values of CSS variables
+
+```
+const elm = document.documentElement;
+elm.style.setProperty('--USER-THEME-COLOR', 'tomato');
+```
+
+### Adding fallbacks
+
+- We could either put in a default icon by setting it as the fallback (e.g. var(--icon, "/f1cb")), or, since we’re using the content property, we could even put in an error message var(--icon, "no icon set").
+- Fallbacks can be useful when working with Custom Elements and Shadow DOM.
+- The function only accepts two parameters, assigning everything following the first comma as the second parameter. If that second parameter is invalid, the fallback will fail.
 
 ## Form styling
 
