@@ -226,11 +226,40 @@ article p:first-child::first-letter {
     <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitatibus mollitia em doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesevoluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.Non eligendi possimus necessitatibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.</p>
     <p>Lorem, ipsum dolor sit amet, consectetur adipisicing elit. Non eligendi possimus necessitat  rerum libero, quas praesevoluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid aibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum libero, quas praesentium reprehenderit.uptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum liber utem ex amet perspm doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolorem rerum uas praesevoluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid aibus mollitia voluptatem doloribus autem ex amet perspiciatis unde, beatae aliquid architecto porro dolor</p>
   </article>
-  
+</body>
+</html>
+```
+## Add a drop cap
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+p:first-child:first-letter {
+  color: #903;
+  float: left;
+  font-family: Georgia;
+  font-size: 75px;
+  line-height: 60px;
+  padding-top: 4px;
+  padding-right: 8px;
+  padding-left: 3px;
+}
+  </style>
+</head>
+<body>
+
+  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita, modi corporis voluptates, distinctio nemo animi voluptatem! Maxime facere tempora, eveniet ducimus enim nam in accusamus, possimus consectetur nulla animi asperiores!</p>
   
 </body>
 </html>
 ```
+See also:
+
+- https://alligator.io/css/drop-caps
 
 ## Columns of lazy-loaded posts
 ```
