@@ -611,16 +611,32 @@ img {
 
 ## Basic Link Rollover as CSS Sprite
 ```
-a {
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+  a {
        display: block;
-       background: url(sprite.png) no-repeat;
-       height: 30px;
-       width: 250px;
+       background: url("https://www.w3schools.com/css/img_navsprites.gif") no-repeat;
+       height: 44px;
+       width: 46px;
 }
 
 a:hover {
-       background-position: 0 -30px;
+       background-position: -47px 0px;
+       width: 43px;
 }
+    
+  </style>
+</head>
+<body>
+
+  <a href="#"></a>
+</body>
+</html>
 ```
 
 ## Hamburger menu
