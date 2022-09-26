@@ -229,7 +229,6 @@ article p:first-child::first-letter {
 </body>
 </html>
 ```
-## Add a drop cap
 ```
 <!DOCTYPE html>
 <html>
