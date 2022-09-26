@@ -860,19 +860,14 @@ email.addEventListener("input", function (event) {
 ```
 <!-- Learn about this code on MDN: https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Form_validation -->
 
-<form novalidate>
-  <p>
-    <label for="mail">
-      <span>Please enter an email address:</span>
-      <input type="email" id="mail" name="mail">
-      <span class="error" aria-live="polite"></span>
-    </label>
-  </p>
-  <button>Submit</button>
-</form>
-
-
-/* This is just to make the example nicer */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+</head>
+  <style>
+  /* This is just to make the example nicer */
 body {
   font: 1em sans-serif;
   padding: 0;
@@ -929,7 +924,25 @@ input:focus:invalid {
   padding: 0.3em;
 }
 
+  </style>
 
+<body>
+  
+  <form novalidate>
+  <p>
+    <label for="mail">
+      <span>Please enter an email address:</span>
+      <input type="email" id="mail" name="mail">
+      <span class="error" aria-live="polite"></span>
+    </label>
+  </p>
+  <button>Submit</button>
+</form>
+
+  
+</body>
+  
+    <script>
 // There are many ways to pick a DOM node; here we get the form itself and the email
 // input box, as well as the span element into which we will place the error message.
 
@@ -960,6 +973,8 @@ form.addEventListener("submit", function (event) {
     event.preventDefault();
   }
 }, false);
+  </script>
+</html>
 ```
 
 ```
