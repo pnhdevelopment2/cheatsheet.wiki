@@ -40,9 +40,15 @@ ul li{
 <body>
 
 <ul>
-  <li id="content-one">Title 1</li>
-  <li id="content-two">Title 2</li>
-  <li id="content-three">Title 3</li>
+  <li>
+    <a id="content-one" data-target-class="content-one">Title 1</a>
+  </li>
+  <li>
+    <a id="content-two" data-target-class="content-two">Title 2</a>
+  </li>
+  <li>
+    <a id="content-three" data-target-class="content-three">Title 3</a>
+  </li>
 </ul>
 
 <div class="content-wrapper">
@@ -65,6 +71,20 @@ ul li{
 </div>
 
 </body>
+  <script>
+     
+const links = document.getElementsByTagName("a");
+
+function linkClicked(event){
+  console.log(event.target.getAttribute('data-target-class'));  
+}
+
+for (let link of links) {
+  link.addEventListener("click", linkClicked);
+}
+    
+    
+  </script>
 </html>
 ```
 
