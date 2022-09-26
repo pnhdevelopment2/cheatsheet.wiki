@@ -567,9 +567,30 @@ background-size: 100%;
 
 ## Loading images as backgrounds
 ```
-img {
-   background: url(loader.gif) no−repeat 50% 50%;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+div {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/92/Loading_icon_cropped.gif');
+  max-width: 400px;
+  width: 100%;
+  padding-bottom: 50%;
+  background-repeat: no-repeat;
+  border: 1px solid black;
+  background-position: center;
 }
+  </style>
+</head>
+<body>
+  
+  <div></div>
+
+  
+</body>
+</html>
 ```
 
 ## CSS sliding button icon
