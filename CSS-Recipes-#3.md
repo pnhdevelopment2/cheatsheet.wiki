@@ -595,8 +595,142 @@ div {
 
 ## CSS sliding button icon
 
-- https://codepen.io/harismahmood89/pen/IpLst
-- http://jsfiddle.net/Marcel/h9EX9/1/
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
+  <style>
+  .btn{
+  font-family: 'Montserrat', sans-serif;
+  color: white;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 2px;
+  line-height: 45px;
+  border: 2px solid #fff;
+  border-radius: 3px;
+  box-shadow: 0 -3px rgba(0, 0, 0, 0.1) inset;
+  padding: 0 42px;
+  position: relative;
+  transition: opacity 0.3s linear 0s;
+}
+
+.btn span{
+  left: 0;
+  position: relative;
+  transition: all 0.2s ease-out 0s;
+}
+
+.btn i{
+  width: 18px;
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  margin-top: -9px;
+  line-height: 18px;
+  opacity: 0;
+  transition: all 0.2s ease-out 0s;
+}
+
+.btn:hover span{
+  left: -18px;
+}
+
+.btn:hover i{
+  opacity: 1;
+  right: 24px;
+}
+
+
+/* CONTAINER - centering content and setting bg color
+======================================================== */
+html{ height: 100%; }
+
+body{
+  height: 95%;
+  background-color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+  </style>
+</head>
+<body>
+  
+  <a href="#" class="btn">
+  <span>Fly Away Ass</span>
+  <i class="fa fa-send"></i>
+</a>
+
+  
+</body>
+</html>
+```
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+  body {
+    font:1em/1.4 sans-serif;
+}
+li {
+    overflow: hidden;
+    background: #ddd;
+    list-style: none;
+    white-space:nowrap;
+    margin-right: 10px;
+    border-radius: 25px;
+    display: inline-block;
+}
+    li a {
+        opacity: 0;
+        color: #666;
+        max-width: 0;
+        display: inline-block;
+        text-decoration: none;
+        transition: max-width 1s ease-out .1s, opacity 1s ease-out .1s, color;
+    }
+        li a:hover {
+            color: #c33;
+        }
+        li a i {
+            float:right;
+            display: block;
+            padding-right: 1em;
+            font:1em/1 'rokkitt', sans-serif;
+        }
+    li b {
+        color: #c33;
+        line-height:1;
+        font-size: 25px;
+        display: inline-block;
+        padding:.125em .375em;
+    }
+    li:hover {}
+        li:hover a {
+            opacity: 1;
+            max-width: 150px;
+            transition: max-width 1s ease-out .1s, opacity 1s ease-out .1s, color .2s;
+        }
+
+  </style>
+</head>
+<body>
+  <ul>
+    <li><b>♥</b><a href="#"><i>29 Likes</i></a></li>
+    <li><b>♫</b><a href="#"><i>2 Comments</i></a></li>
+    <li><b>♡</b><a href="#"><i>design, link</i></a></li>
+</ul>
+</body>
+</html>
+```
 
 ## Basic Link Rollover as CSS Sprite
 ```
