@@ -352,7 +352,36 @@ app.component.html
 For sass, replace ```:host``` with ```\:host```
 
 ## Centering things
+
 ### Vertically and horizontally
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border: 3px solid green; 
+}
+</style>
+</head>
+<body>
+
+<h2>Flexbox Centering</h2>
+
+<p>A container with both the justify-content and the align-items properties set to <em>center</em> will align the item(s) in the center (in both axis).</p>
+
+<div class="center">
+  <p>I am vertically and horizontally centered.</p>
+</div>
+
+</body>
+</html>
+```
+
 ```
   <style>
     section {
@@ -436,6 +465,31 @@ img {
 </body>
 </html>
 ```
+
+### Horizontally centred
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.horizontally-centered {
+  margin: auto;
+  max-width: 100px;
+  /* height:60px; */
+  border: 3px solid #73AD21;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<div class="horizontally-centered">
+  test
+</div>
+</body>
+</html>
+```
+
 ## CSS Resets
 
 - https://bitsofco.de/a-look-at-css-resets-in-2018
