@@ -505,15 +505,72 @@ Some examples:
 
 ## CSS columns
 ```
-#columns-3 {
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+  #columns-3 {
+    font-family: 'Calibri';
    text-align: justify;
-   -moz-column-count: 3;
-   -moz-column-gap: 12px;
-   -moz-column-rule: 1px solid #c4c8cc;
-   -webkit-column-count: 3;
-   -webkit-column-gap: 12px;
-   -webkit-column-rule: 1px solid #c4c8cc;
+   column-count: 3;
+   column-gap: 12px;
+   column-rule: 1px solid #c4c8cc;
+   max-width: 800px;
+   margin: auto;
+
+   
 }
+    .post{ 
+      break-inside: avoid-column;
+      display:inline-block;
+ }
+    h1{ margin-top: 0 }
+    
+  </style>
+</head>
+<body>
+
+  <div id="columns-3">
+    <div class="post">
+      <h1>Sample</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est necessitatibus mollitia officiis atque. Fuga harum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+    </div>
+
+    <div class="post">
+      <h1>Sample</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipllitia officiis atque. Fuga harum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+    </div>
+  
+    <div class="post">
+      <h1>Sample</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipllitia officiis atque. Fuga harum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+    </div>
+
+    <div class="post">
+      <h1>Sample</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est necessitatibus mollitia officiis atque. Fuga harum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est necessitatibus mollitia officiis atque. Fuga harum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+
+    </div>
+    
+    <div class="post">
+      <h1>Sample</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est necessitatibus mollitia officiis atque. Fuga harum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+    </div>
+    
+    <div class="post">
+      <h1>Sample</h1>
+      <p>Lorem ipsum dolor sit amet, conecessitatibus rum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+      <p>Lorem ipsum dolor sit amet, conecessitatibus rum pariatur necessitatibus, error quo aliquid aut recusandae, aperiam earum ad delectus maiores quibusdam molestiae sequi.</p>
+    </div>
+    
+  </div>
+  
+</body>
+</html>
 ```
 See also:
 
