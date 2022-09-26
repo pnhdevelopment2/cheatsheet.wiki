@@ -503,38 +503,6 @@ Some examples:
 - https://github.com/jgthms/minireset.css
 - https://cssdeck.com/blog/scripts/vanilla-css-un-reset
 
-## Add a drop cap
-```
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>JS Bin</title>
-  <style>
-p:first-child:first-letter {
-  color: #903;
-  float: left;
-  font-family: Georgia;
-  font-size: 75px;
-  line-height: 60px;
-  padding-top: 4px;
-  padding-right: 8px;
-  padding-left: 3px;
-}
-  </style>
-</head>
-<body>
-
-  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita, modi corporis voluptates, distinctio nemo animi voluptatem! Maxime facere tempora, eveniet ducimus enim nam in accusamus, possimus consectetur nulla animi asperiores!</p>
-  
-</body>
-</html>
-```
-See also:
-
-- https://alligator.io/css/drop-caps
-
 ## CSS columns
 ```
 #columns-3 {
