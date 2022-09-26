@@ -492,9 +492,16 @@ img {
 
 ## CSS Resets
 
-- https://bitsofco.de/a-look-at-css-resets-in-2018
-- https://meyerweb.com/eric/tools/css/reset
-- https://css-tricks.com/reboot-resets-reasoning
+The goal of a reset stylesheet is to reduce browser inconsistencies in things like default line heights, margins and font sizes of headings, and so on.
+
+Some examples:
+
+- https://github.com/necolas/normalize.css
+- https://getbootstrap.com/docs/4.0/content/reboot
+- http://tantek.com/log/2004/undohtml.css
+- https://meyerweb.com/eric/tools/css/reset/reset.css
+- https://github.com/jgthms/minireset.css
+- https://cssdeck.com/blog/scripts/vanilla-css-un-reset
 
 ## Add a drop cap
 ```
