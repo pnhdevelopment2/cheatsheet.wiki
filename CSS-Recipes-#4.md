@@ -469,7 +469,7 @@ p:nth-of-type(3n-1) {
 - https://www.digitalocean.com/community/tutorials/css-root-pseudo-class
 - https://css-tricks.com/almanac/selectors/r/root/
 
-## Iframes
+## I-frames
 
 What you must keep in mind when thinking about an iframe is that it lets you embed an independent HTML document with its browsing context.
 
