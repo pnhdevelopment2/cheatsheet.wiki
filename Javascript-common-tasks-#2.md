@@ -256,7 +256,131 @@ for (var i = 0; i < accordion.length; i++) {
 
 
 ## Image carousel
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+    .wrapper{
+      width: 100%;
+      max-width: 800px;
+      overflow: hidden;
+      border: 1px solid black;
+      margin: auto;
+    }
+    .inner-wrapper{
+      width: 9300px;
+      /*transform: translateX(-300px)*/
+      transition: 0.2s;
+    }
+    .img-wrapper{
+      width: 200px;
+      background-color: skyblue;
+      height: 200px;
+      display: inline-block;
+    }
 
+    .img-wrapper img{
+      /*display: block;*/
+    }
+/*    .img-wrapper img{
+      position: absolute;
+      width: 100%;
+      display: inline-block;
+    }*/
+
+ 
+
+  </style>
+</head>
+<body>
+  
+<div class="wrapper">
+  
+  <div class="inner-wrapper">
+
+    <div class="inner-inner-wrapper">
+      
+          <div class="img-wrapper">
+            <img src="https://picsum.photos/200/200" alt="">
+          </div>
+          <div class="img-wrapper">
+            <img src="https://picsum.photos/200/200" alt="">
+          </div>
+          <div class="img-wrapper">
+            <img src="https://picsum.photos/200/200" alt="">
+          </div>
+          <div class="img-wrapper">
+            <img src="https://picsum.photos/200/200" alt="">
+          </div>
+          <div class="img-wrapper">
+            <img src="https://picsum.photos/200/200" alt="">
+          </div>
+
+    </div>
+
+  </div>
+</div>
+
+<button id="left">Left</button>
+<button id="right">Right</button>
+
+    <!-- <img src="https://picsum.photos/200/200" alt="">
+    <img src="https://picsum.photos/200/200" alt="">
+    <img src="https://picsum.photos/200/200" alt="">
+    <img src="https://picsum.photos/200/200" alt="">
+    <img src="https://picsum.photos/200/200" alt="">
+    <img src="https://picsum.photos/200/200" alt="">
+    <img src="https://picsum.photos/200/200" alt=""> -->
+
+
+
+
+  <script>
+    // let left = document.getElementById("left");
+    // let right = document.getElementById("right");
+    // let innerWrapper = document.querySelector(".inner-wrapper")
+    // let translateX = 0;
+
+    // left.addEventListener("click", () => { 
+    //   translateX += 200;
+    //   innerWrapper.style.transform="translateX(-" + translateX + "px)"
+    // })
+
+    // right.addEventListener("click", () => { 
+    //   translateX -= 200; 
+    //   innerWrapper.style.transform="translateX(-" + translateX + "px)"
+    // })
+
+
+    window.addEventListener("load", getWrapperWidth);
+    window.addEventListener("resize", getWrapperWidth);
+
+    function getWrapperWidth(){
+      return document.querySelector(".wrapper").offsetWidth;
+      console.log(imgWrapperWidth)
+      for(item of document.querySelectorAll(".img-wrapper")){ 
+        item.style.width = imgWrapperWidth / 4;
+      }
+
+
+    }
+
+  </script>
+</body>
+</html>
+
+
+<!-- https://www.w3schools.com/howto/howto_css_menu_horizontal_scroll.asp
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_menu_hor_scroll
+https://htmldom.dev/drag-to-scroll/
+https://codepen.io/thenutz/pen/VwYeYEE -->
+
+
+```
 
 ## Multistep form
 
