@@ -412,7 +412,9 @@ https://codepen.io/thenutz/pen/VwYeYEE -->
       display: block;
     }
 
-    input[type=text] {
+    input[type=text],
+    input[type=email],
+    input[type=password] {
       width: 100%;
       padding: 12px 20px;
       margin: 8px 0;
@@ -463,21 +465,22 @@ https://codepen.io/thenutz/pen/VwYeYEE -->
 <body>
 
 
-<form action="#sample-url">
+<form id="sampleForm">
 
   <h1>Multi-step Form</h1>
 
   <!-- Step One -->
-  <div class="step-wrapper step-one active">
+  <div class="step-wrapper active">
     <h2>Step One</h2>
     <label for="fname">First Name</label>
-    <input type="text" id="fname" name="firstname" placeholder="First name">
+    <input type="text" id="fname" class="formInput" name="firstname" placeholder="First name" required>
 
     <label for="lname">Last Name</label>
-    <input type="text" id="lname" name="lastname" placeholder="Last name">
+    <input type="text" id="lname" class="formInput" name="lastname" placeholder="Last name" required>
 
     <label for="country">Country</label>
-    <select id="country" name="country">
+    <select id="country" class="formInput" name="country" required>
+      <option value="">Please choose a country</option>
       <option value="australia">Australia</option>
       <option value="canada">Canada</option>
       <option value="usa">USA</option>
@@ -485,26 +488,26 @@ https://codepen.io/thenutz/pen/VwYeYEE -->
   </div> <!-- END OF Step One -->
 
   <!-- Step Two -->
-  <div class="step-wrapper step-two">
+  <div class="step-wrapper">
     <h2>Step Two</h2>
     <label for="email">Email</label>
-    <input type="text" id="email" name="email" placeholder="Email">
+    <input type="email" id="email" class="formInput" name="email" placeholder="Email" required>
 
     <label for="password">Password</label>
-    <input type="text" id="password" name="password" placeholder="Password">
+    <input type="password" id="password" class="formInput" name="password" placeholder="Password" required>
   </div> <!-- END OF Step Two -->
 
   <!-- Step Three -->
-  <div class="step-wrapper step-three">
+  <div class="step-wrapper">
     <h2>Step Three</h2>
 
     Gender
     <div>
-      <input type="radio" id="female" name="gender" value="female">
+      <input type="radio" id="female" name="gender" value="female" required>
       <label for="female">Female</label>
     </div>
     <div>
-      <input type="radio" id="male" name="gender" value="male">
+      <input type="radio" id="male" name="gender" value="male" required>
       <label for="male">Male</label>
     </div><br>
 
@@ -525,20 +528,82 @@ https://codepen.io/thenutz/pen/VwYeYEE -->
   </div> <!-- END OF Step Three -->
 
   <!-- Step Four -->
-  <div class="step-wrapper step-four">
+  <div class="step-wrapper">
     <h2>Step Four</h2>
     
     Leave a message
-    <textarea name="" id=""></textarea>
+    <textarea name="" id="" required></textarea>
 
   </div> <!-- END OF Step Four -->
 
   <!-- Navigation buttons -->
-  <button class="button">Previous</button>
-  <button class="button">Next</button> <!-- END OF Navigation buttons -->
+  <button class="button" id="previous">Previous</button>
+  <button class="button" id="next">Next</button> <!-- END OF Navigation buttons -->
   
+  <span id="counterSpan"></span>
 </form>
 
+<script>
+
+
+/* 'Next' and 'Previous' buttons */
+let previous = document.getElementById("previous")
+let next = document.getElementById("next")
+
+let counterSpan = document.getElementById("counterSpan")
+
+let sampleForm = document.getElementById("sampleForm")
+let formSteps = document.querySelectorAll(".step-wrapper")
+
+/* Counter represents form step */
+let counter = 0;
+
+
+sampleForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+});
+
+
+previous.addEventListener("click", () => {
+
+  /* Update counter */
+  if(counter <= 0) return;
+  counter -= 1
+  counterSpan.innerHTML = counter
+
+  /* Check for valid inputs of active step. If not, terminate the function */
+  inputsOfActiveFormStep = formSteps[counter].querySelectorAll(".formInput");
+  for(inp of inputsOfActiveFormStep){ 
+    if( !inp.checkValidity() ) { return false }
+  }
+
+  /* If active part of form validates, make next step of form active instead */
+  for(step of formSteps){ step.classList.remove("active") }
+  formSteps[counter].classList.add("active")
+
+})
+
+next.addEventListener("click", () => {
+
+  /* Check for valid inputs of active step. If not, terminate the function */
+  inputsOfActiveFormStep = formSteps[counter].querySelectorAll(".formInput");
+  for(inp of inputsOfActiveFormStep){ 
+    console.log(inp)
+    if( !inp.checkValidity() ) { return false }
+  }
+
+  /* Update counter */
+  if(counter >= formSteps.length - 1) return;
+  counter += 1
+  counterSpan.innerHTML = counter
+
+  /* If active part of form validates, make next step of form active instead */
+  for(step of formSteps){ step.classList.remove("active") }
+  formSteps[counter].classList.add("active")
+
+})
+ 
+</script>
 </body>
 </html>
 ```
