@@ -468,3 +468,19 @@ p:nth-of-type(3n-1) {
 - https://tympanus.net/codrops/css_reference/root/
 - https://www.digitalocean.com/community/tutorials/css-root-pseudo-class
 - https://css-tricks.com/almanac/selectors/r/root/
+
+## Iframes
+
+What you must keep in mind when thinking about an iframe is that it lets you embed an independent HTML document with its browsing context.
+
+Thus, it will be isolated from the JavaScript and CSS of the parent. That is one of the valid purposes to use an iframe: to provide a measure of separation between your application and the iframe content.
+
+Nonetheless, as you will see in this guide, the separation is not so perfect.
+
+The iframe can still behave in annoying or malicious ways: triggering a popup or auto-playing videos for instance.
+
+The other situation when iframes saved my life was when I had to build a WYSIWYG editor for a customer. But the thing with these editors is that you have to find a way to keep the focus and the selection when the user is clicking on all the buttons across the interface.
+
+Because an iframe offers an isolated environment, this means that the focus or the selection is never lost when you are clicking outside of it.
+
+By using communication events between the iframe and the parent (more on how to do so later in this article), I managed to design a powerful editor in a snap.
