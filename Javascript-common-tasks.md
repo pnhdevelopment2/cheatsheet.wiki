@@ -1,4 +1,4 @@
-## Fetch API
+## Fetch API Examples
 ```
 <!DOCTYPE html>
 <html>
@@ -44,18 +44,6 @@
 </body>
 </html>
 ```
-
-## Fetch API
-```
-// url (required), options (optional)
-fetch('https://davidwalsh.name/some/url', {
-  method: 'get'
-}).then(function(response) {
-  
-}).catch(function(err) {
-  // Error :(
-});
-```
 ```
 <!DOCTYPE html>
 <html>
@@ -99,6 +87,20 @@ fetch('https://davidwalsh.name/some/url', {
     console.log(error);
   });   
 ```
+
+## Fetch API Notes
+
+```
+// url (required), options (optional)
+fetch('https://davidwalsh.name/some/url', {
+  method: 'get'
+}).then(function(response) {
+  
+}).catch(function(err) {
+  // Error :(
+});
+```
+
 ```
   function reqListener() {
   var data = JSON.parse(this.responseText);
