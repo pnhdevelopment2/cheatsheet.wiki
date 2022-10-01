@@ -257,7 +257,7 @@ hello = (param) => {
 }
 ```
 
-````
+```
 hello1 = function() {
   console.log(this)
 }
@@ -387,3 +387,22 @@ xmlDoc.getElementsByTagName("title")[0].childNodes[0].nodeValue;
 </body>
 </html>
 ```
+
+## Multiple event listeners attached to the same element
+
+- https://dev.to/ferdunt/multiple-events-to-a-listener-with-javascript-2bj8
+
+## Advantages of createElement over innerHTML?
+
+innerHTML is the worst option for appending elements to the DOM, no matter the use case. The various "append" methods are all faster, and should be preferred when adding single elements. If adding multiple elements at once, use a DocumentFragment and append all of the elements in one go. This is used to minimize the expensive recalculate, layout, & paint cycles that must be performed every time the DOM changes.
+
+There are several advantages to using createElement instead of modifying innerHTML (as opposed to just throwing away what's already there and replacing it) besides safety, like Pekka already mentioned:
+Preserves existing references to DOM elements when appending elements
+
+When you append to (or otherwise modify) innerHTML, all the DOM nodes inside that element have to be re-parsed and recreated. If you saved any references to nodes, they will be essentially useless, because they aren't the ones that show up anymore.
+Preserves event handlers attached to any DOM elements
+
+This is really just a special case (although common) of the last one. Setting innerHTML will not automatically reattach event handlers to the new elements it creates, so you would have to keep track of them yourself and add them manually. Event delegation can eliminate this problem in some cases.
+Could be simpler/faster in some cases
+
+If you are doing lots of additions, you definitely don't want to keep resetting innerHTML because, although faster for simple changes, repeatedly re-parsing and creating elements would be slower. The way to get around that is to build up the HTML in a string and set innerHTML once when you are done. Depending on the situation, the string manipulation could be slower than just creating elements and appending them.
