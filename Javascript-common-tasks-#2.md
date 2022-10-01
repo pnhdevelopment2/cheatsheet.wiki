@@ -11,11 +11,12 @@
 
 body{
   margin: 1rem;
+  font-family: "Calibri";
 }
 
 a{
   background-color:  lightgrey;
-  padding: 0.4rem 0.8rem;
+  padding: 0.5rem 1rem;
   border-radius: 0.5rem 0.5rem 0 0;
   text-decoration: none;
   color: black;
