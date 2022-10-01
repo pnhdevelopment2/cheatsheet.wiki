@@ -92,87 +92,129 @@ for (let link of links) {
 
 ```
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
 
-  body{
-    font-family: 'Calibri';
-  }
-  .accordion {
-    max-width: 30rem;
-    counter-reset: list-number;
-  }
-  .step{
-    border: 1px solid black;
-    margin-bottom: 0.2rem;
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
+body{
+  font-family: 'Calibri';
+}
+.accordion-wrapper {
+  counter-reset: list-number;
+}
 
-  .instructions{
-    max-height: 0;
-    overflow: hidden;
-    transition: 1s;
-    opacity: 0;
-    margin-left: 48px;
-  }
-  .active{
-    max-height: 600px;
-    opacity: 1;
-    transition: all 1s;
-  }
-  .step h1:before {
-    counter-increment: list-number;
-    content: counter(list-number);
-    margin-right: 10px;
-    margin-bottom:10px;
-    width:35px;
-    height:35px;
-    display:inline-flex;
-    align-items:center;
-    justify-content: center;
-    font-size:16px;
-    background-color: black;
-    color: white;
-    border: 1px solid black;
-  }
-  h1{
-    font-size: 1rem;
-  }
-  p{
-    margin-top: 0;
-  }
-  
-  </style>
+.accordion-inner-wrapper {
+  border:1px solid black;
+  margin-bottom: 0.3rem;
+}
 
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 14px 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.accordion:before {
+  counter-increment: list-number;
+  content: counter(list-number);
+  margin-right: 10px;
+  width:35px;
+  height:35px;
+  display:inline-flex;
+  align-items:center;
+  justify-content: center;
+  font-size:16px;
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+}
+
+.active, .accordion:hover {
+  background-color: #ccc;
+}
+
+.accordion:after {
+  content: '\002B';
+  color: black;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+  margin-top: 9px;
+}
+.active:after {
+  content: "\2212";
+}
+
+.panel {
+  margin-left: 65px;
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s;
+  opacity: 0; 
+}
+.active-panel{ 
+  opacity: 1; 
+}
+
+</style>
 </head>
 <body>
-  
-  <div class="accordion">
-    <div class="step">
-      <h1>Eat Da PooPoo</h1>
-      <div class="instructions active">
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus adipisci reprehenderit perspiciatis, reiciendis nam quod ipsum sapiente in. Voluptate ab laboriosam ipsam ad molestiae sunt optio soluta est explicabo architecto!</p>
-      </div>
-    </div>
-    <div class="step">
-      <h1>Drink Da PooPoo</h1>
-      <div class="instructions active">
-        <p>Amet consectetur adipisicing elit. Ducimus adipisci reprehenderit perspiciatis, reiciendis nam quod ipsum sapient!met consectetur adoluptate ab laboriosam ipsam ad molestiae sunt optio soluta est explicabo archite</p>
-      </div>
-    </div>
-     <div class="step">
-      <h1>Vomit Da PooPoo</h1>
-      <div class="instructions active">
-        <p>Od ipsum sapiente in. Voluptate ab laboriosam ipsam ad molestiae sunt optio soluta est explicabo ar ipsum dolor sit amet consectette in. Voluptate ab laboriosam ipsam ad molestiae sunt optio soluta est explicabo architecto!elit. Ducimus adipisci reprehenderit perspiciatis, reiciendis nam quod ipsum sapiente in. Volupt</p>
-      </div>
+
+<h2>Accordion with symbols</h2>
+<p>In this example we have added a "plus" sign to each button. When the user clicks on the button, the "plus" sign is replaced with a "minus" sign.</p>
+
+<div class="accordion-wrapper">
+
+  <div class="accordion-inner-wrapper">
+    <button class="accordion">Section One</button>
+    <div class="panel">
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
     </div>
   </div>
 
+  <div class="accordion-inner-wrapper">
+    <button class="accordion">Section Two</button>
+    <div class="panel">
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+  </div>
+
+  <div class="accordion-inner-wrapper">
+    <button class="accordion">Section Three</button>
+    <div class="panel">
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+var accordion = document.getElementsByClassName("accordion");
+
+for (var i = 0; i < accordion.length; i++) {
+  accordion[i].addEventListener("click", function() {
+
+    this.classList.toggle("active");
+
+    /* Toggle panel height and opacity */
+    var panel = this.nextElementSibling;
+    if (panel.style.maxHeight) {
+      panel.style.maxHeight = null;
+      panel.classList.remove("active-panel")
+    } else {
+      panel.style.maxHeight = panel.scrollHeight + "px";
+      panel.classList.add("active-panel")
+    } 
+  });
+}
+</script>
 </body>
 </html>
 ```
