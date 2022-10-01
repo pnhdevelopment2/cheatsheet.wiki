@@ -8,62 +8,79 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <style>
-.content-wrapper{
-  border: 1px solid black;
-  margin-bottom: 1px;
+
+body{
+  margin: 1rem;
 }
 
-.content-one, .content-two, .content-three{
-  display: none;
+a{
+  background-color:  lightgrey;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.5rem 0.5rem 0 0;
+  text-decoration: none;
+  color: black;
+  transition: 0.2s;
+}
+a:hover{
+  background-color: grey;
+}
+
+.active{
+  background-color: grey;
+}
+
+hr{
+  border: 0;
+  border-top: 1px solid black;
+  margin-top: 13px;
+}
+
+h1{
+  margin-top: 0.5rem;
+  margin-bottom: 0rem;
+}
+
+.content-wrapper{
+  position: relative;
+}
+
+.content{
+  border: 1px solid black;
+  position: absolute;
+  opacity: 0;
+  padding: 0rem 1rem;
+  transition: 0.2s;
 }
 
 .visible{
-  display: block;
-}
-
-ul{
-  padding: 0;
-  margin: 0;
-} 
-
-ul li{
-  display: inline-block;
-  padding: 0;
-  margin: 0;
-  padding: 0.2rem 0.5rem;
-  border-color: black;
-  border-style: solid;
-  border-width: 1px 1px 0px 1px;
+  opacity: 1;
 }
   </style>
 </head>
 <body>
 
-<ul>
-  <li>
-    <a id="content-one" data-target-class="content-one">Title 1</a>
-  </li>
-  <li>
-    <a id="content-two" data-target-class="content-two">Title 2</a>
-  </li>
-  <li>
-    <a id="content-three" data-target-class="content-three">Title 3</a>
-  </li>
-</ul>
+<nav>
+  <a href="#" id="content-one" class="active">Title 1</a>
+  <a href="#" id="content-two">Title 2</a>
+  <a href="#" id="content-three">Title 3</a>
+</nav>
+
+<hr>
+
 
 <div class="content-wrapper">
   
-  <div class="content-one visible">
+  <div class="content visible" data-target="content-one">
     <h1>Title 1</h1>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum accusantium doloremque fugiat reiciendis sint tempora quas necessitatibus excepturi recusandae nulla quos odio beatae molestias minima vero quis, labore quasi atque.</p>
   </div>
 
-  <div class="content-two">
+  <div class="content" data-target="content-two">
     <h1>Title 2</h1>
     <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?</p>
   </div>
 
-  <div class="content-three">
+  <div class="content" data-target="content-three">
     <h1>Title 3</h1>
     <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio.</p>
   </div>
@@ -72,20 +89,37 @@ ul li{
 
 </body>
   <script>
-     
+
+/* (1). Get all links and add an event listener to each */
 const links = document.getElementsByTagName("a");
+for (let link of links) { link.addEventListener("click", processClickedLink); }
 
-function linkClicked(event){
-  console.log(event.target.getAttribute('data-target-class'));  
-}
 
-for (let link of links) {
-  link.addEventListener("click", linkClicked);
+function processClickedLink(event){
+
+/* (2). Remove the .visible class from every .content div */
+  contents = document.querySelectorAll(".content");
+
+  for(content of contents){
+    content.classList.remove("visible")
+  }
+
+/* (3). Get the link's id and select the .content div with the corresponding data-target */
+  id = event.target.getAttribute('id')
+  t = document.querySelector("[data-target=" + id + "]")
+
+/* (4). Add the .visible class to the selected .content div*/
+  t.classList.add("visible")
+
+/* (5). Update active link */
+  for(link of links){ link.classList.remove("active") }
+  event.target.classList.add("active")
+
 }
-    
     
   </script>
 </html>
+
 ```
 
 ## Accordion
