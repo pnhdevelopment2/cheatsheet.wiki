@@ -151,29 +151,60 @@ fetch('./api/some.json')
 });
 ```
 
-## XMLHttpRequest
+## XMLHttpRequest Example
 ```
-// Just getting XHR is a mess!
-if (window.XMLHttpRequest) { // Mozilla, Safari, ...
-  request = new XMLHttpRequest();
-} else if (window.ActiveXObject) { // IE
-  try {
-    request = new ActiveXObject('Msxml2.XMLHTTP');
-  } 
-  catch (e) {
-    try {
-      request = new ActiveXObject('Microsoft.XMLHTTP');
-    } 
-    catch (e) {}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+</head>
+<body>
+  <h1>Authors</h1>
+  <ul id="authors"></ul>
+</body>
+</html>
+
+<script>
+ function createNode(element) { return document.createElement(element); }
+ function append(parent, el) { return parent.appendChild(el); }
+  
+  
+ /* (1). Create a new XMLHttpRequest object */
+let xhr = new XMLHttpRequest();
+
+/* (2). Make a GET-request for a URL, then send the request over the network */
+xhr.open('GET', 'https://randomuser.me/api/?results=10');
+xhr.send();
+
+/* (3). This will be called after the response is received */
+xhr.onload = function() {
+  if (xhr.status != 200) { // analyze HTTP status of the response
+    console.log(`Error ${xhr.status}: ${xhr.statusText}`); // e.g. 404: Not Found
+  } else { // show the result
+    const obj = JSON.parse(xhr.response);
+    console.log(obj.results);
+    const ul = document.getElementById('authors');
+    
+    obj.results.map(function(author) {
+      let li = createNode('li'),
+          img = createNode('img'),
+          span = createNode('span');
+      img.src = author.picture.medium;
+      span.innerHTML = `${author.name.first} ${author.name.last}`;
+      append(li, img);
+      append(li, span);
+      append(ul, li);
+    })
+    
   }
-}
+};
 
-// Open, send.
-request.open('GET', 'https://davidwalsh.name/ajax-endpoint', true);
-request.send(null);
+  </script>
 ```
 
-## XMLHttpRequest
+## XMLHttpRequest Notes
 ```
 // Just getting XHR is a mess!
 if (window.XMLHttpRequest) { // Mozilla, Safari, ...
