@@ -253,7 +253,24 @@ for (var i = 0; i < accordion.length; i++) {
 </body>
 </html>
 ```
+## Image carousel libraries
+- https://splidejs.com
+- https://www.embla-carousel.com
+- https://flickity.metafizzy.co
+- https://nickpiscitelli.github.io/Glider.js
+- http://ganlanyuan.github.io/tiny-slider
+- https://blueimp.github.io/Gallery
+- https://swiperjs.com
+- https://swiffyslider.com/examples
+- https://keen-slider.io
+- https://glidejs.com/docs
+- https://pawelgrzybek.github.io/siema
+- https://loryjs.github.io/lory
+- https://github.com/abhiomkar/portfolio-js
+- https://github.com/pasor1/vanilla-js-infinite-carousel
 
+Coding notes:
+- https://web.dev/css-scroll-snap/#example:-a-horizontal-gallery
 
 ## Image carousel
 ```
