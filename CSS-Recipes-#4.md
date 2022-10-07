@@ -1,3 +1,232 @@
+## Vertical Text
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+  .wrapper{
+    max-width: 400px;
+    margin: auto;
+  }
+
+  h3{
+     
+      font: bold 12px Sans-Serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: #369;
+      color: #fff;
+      padding: 5px 1rem;
+      margin: 0 0 10px 0;
+      line-height: 24px;
+  }
+
+  aside{
+    border: 2px solid #369;
+    margin-bottom: 1rem;
+  }
+
+  aside p{
+    padding-left: 1rem;
+      padding-right: 1rem;
+  }
+  </style>
+</head>
+<body>
+  
+<div class="wrapper">
+
+  <aside>
+    <h3>Heading and stuff</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  </aside>
+
+  <aside>
+    <h3>Heading and stuff</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  </aside>
+
+</div>
+  
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+    
+    section {
+  max-width: 800px;
+  margin:auto;
+  position:relative;
+  padding-top: 1px;
+  border-bottom: 2px solid lightblue;
+}
+
+section > .title {
+  /* position: absolute; */
+  background-color: lightblue;
+  padding: 10px;
+  font-size: 25px;
+  text-transform: uppercase;
+  font-family: Sans-serif;
+  font-weight: normal;
+}
+
+@media only screen and (min-width: 600px) {
+  
+ .title {
+    transform-origin: top left;
+    left:0;
+    top:0;
+    transform: rotate(90deg) translateY(-100%);
+  }
+
+  #text-container{
+    margin-left: 4rem;
+  }
+  
+  section > .title {
+    position: absolute;
+  }
+  
+}
+
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center">Instructions</h1>
+<section>
+
+  <h1 class="title">Introduction</h1>
+
+  <div id="text-container">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+  </div>
+  
+</section>
+  
+<section>
+
+  <h1 class="title">Body</h1>
+
+  <div id="text-container">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+  </div>
+  
+</section>
+  
+<section>
+
+  <h1 class="title">Conclusion</h1>
+
+  <div id="text-container">
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam quasi, aliquam nisi explicabo, et doloremque libero illum neque dolore nesciunt laborum, quae, quas alias eos nulla reiciendis blanditiis quo eum!</p>
+  </div>
+  
+</section>
+  
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+  <style>
+  #page-wrap { 
+  max-width: 600px; 
+  margin: 80px auto;
+}
+
+aside {
+  display: block;
+  position: relative;
+  margin: 40px 0;
+  min-height: 140px;
+}
+
+aside h3 {
+  font: bold 12px Sans-Serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: #369;
+  color: #fff;
+  padding: 5px 10px;
+  margin: 0 0 10px 0;
+  line-height: 24px;
+}
+
+ aside {
+  border-left: 34px solid #369;
+  padding-left: 10px;
+}
+aside h3 {
+  /* Abs positioning makes it not take up vert space */
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  /* Border is the new background */
+  background: none;
+
+  /* Rotate from top left corner (not default) */
+  transform-origin: 0 0;
+  transform: rotate(90deg);
+}
+
+  </style>
+</head>
+<body>
+  
+<div id="page-wrap">
+  <h1 style="text-align: center">Instructions</h1>
+  <aside>
+    <h3>Introduction</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore e
+      t dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  </aside>
+
+  <aside>
+    <h3>Body</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  </aside>
+  
+  <aside>
+    <h3>Conclusion</h3>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  </aside>
+
+</div>
+</body>
+</html>
+
+```
 ## CSS Arrows
 
 - https://codepen.io/erindotio/pen/nRRgOK
