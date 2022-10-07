@@ -1,3 +1,132 @@
+## Shopping Cart (Incomplete)
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
+<body>
+	<div id="catalogueDiv"></div>
+	<div id="cartDiv">
+		<h1>Your Cart</h1>
+	</div>
+
+	<script>
+
+	class Cart {
+      
+      /* Insert complete store catalogue into Cart class */
+	  constructor(completeCatalogue, myCart = []) {
+        this.completeCatalogue = completeCatalogue;
+        this.myCart = myCart;
+	  }
+      
+      /* Displays complete store catalogue by looping through
+         catalogue array and building HTML */
+      displayCompleteCatalogue(){
+        let catalogueDiv = document.getElementById("catalogueDiv");
+        
+        for (let item of this.completeCatalogue) {
+          
+          // console.log(item)
+          let post = createNode('div');
+          post.textContent = item.productName +", $" + item.price;
+          let addToCart = createNode('button');
+          addToCart.textContent = 'Add to Cart';
+          addToCart.setAttribute('data-productInfo', JSON.stringify(item) );
+          addToCart.addEventListener("click", (event) => {
+			this.addToCart(event.target)  
+          })
+          
+          append(catalogueDiv, post);
+          append(catalogueDiv, addToCart);
+        }
+      }
+      
+      /* Adds item to myCart array */
+      addToCart(item){
+      	let productInfo = JSON.parse( item.getAttribute('data-productInfo') );
+
+      	this.myCart.push(productInfo);
+
+      	console.log(this.myCart)
+      	//this.updateCart()
+      }
+
+      displayCart(){
+      	let cartDiv = document.getElementById("cartDiv");
+
+      	const myCart = [
+			{ productID: 1328, productName: "Shirt", price: 24.95, qty: 2 },
+			{ productID: 3529, productName: "Jeans", price: 19.95, qty: 1 },
+			{ productID: 8435, productName: "Tracksuit Pants", price: 9.95, qty: 1 }
+		];
+
+      	for (let cartItem of myCart) {
+      		let post = createNode('div');
+            post.textContent = cartItem.productName +", $" + cartItem.price +" x " + cartItem.qty;
+            append(cartDiv, post);
+      	}
+
+      	let total = 0;
+      	for (let cartItem of myCart) {
+      		total +=  cartItem.price * cartItem.qty
+      	}
+
+      	let totalPrice = createNode('div');
+      		totalPrice.textContent = 'Total: $' + total.toFixed(2);
+      	append(cartDiv, totalPrice);
+
+      	let proceedToCheckout = createNode('button');
+      	    proceedToCheckout.textContent = 'Proceed to Checkout';
+      	append(cartDiv, proceedToCheckout);
+      }
+	  
+	}
+	
+	/* Complete Catalogue Data */	
+    const completeCatalogue = [
+		{ productID: 1328, productName: "Shirt", price: 24.95, qty: 0 },
+		{ productID: 3529, productName: "Jeans", price: 19.95, qty: 0 },
+		{ productID: 8435, productName: "Tracksuit Pants", price: 9.95, qty: 0 }
+	];
+     
+    /* Initialise Cart Class */ 
+    let newCartInstance = new Cart(completeCatalogue)
+    newCartInstance.displayCompleteCatalogue()
+    newCartInstance.displayCart()
+
+    
+   
+/* HTML utility functions */
+function createNode(element) { return document.createElement(element); }
+function append(parent, el) { return parent.appendChild(el); }
+/* END HTML utility functions */
+
+
+	</script>
+</body>
+</html>
+
+```
+## JS Cart Libraries
+
+### Libraries
+- https://www.cssscript.com/shopping-cart-localstorage
+- https://github.com/ecomplus/shopping-cart
+
+### Tutorials
+- https://www.section.io/engineering-education/javascript-shopping-cart-using-arrays-and-objects
+- https://www.codehim.com/collections/javascript-shopping-cart-examples-with-demo/
+- https://www.smashingmagazine.com/2019/08/shopping-cart-html5-web-storage/
+- https://www.codehim.com/collections/javascript-shopping-cart-examples-with-demo/
+
+## Cookies vs LocalStorage
+- https://www.pivotpointsecurity.com/blog/local-storage-versus-cookies-which-to-use-to-securely-store-session-tokens/
+- https://stackoverflow.com/questions/3220660/local-storage-vs-cookies
+
 ## Pills
 
 ```
