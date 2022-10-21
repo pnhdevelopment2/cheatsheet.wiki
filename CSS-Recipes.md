@@ -1015,3 +1015,61 @@ a:hover .icon{
 </body>
 </html>
 ```
+
+## Bootstrap homework
+
+### Display classes:
+- .d-{value} for xs
+- .d-{breakpoint}-{value} for sm, md, lg, xl, and xxl.
+- .d-flex comes with .flex-row, .flex-row-reverse
+  flex-column-reverse, flex-column, and their responsive alternatives (eg., flex-sm-* etc.)  
+- d-flex justify-content-start etc. Responsive variations also exist for align-items.
+- Display in print: .d-print-* 
+  
+### Centering:
+- .mx-auto class for horizontally centering fixed-width block level content
+  
+
+### Toggle Visibility:
+- Apply .visible or .invisible as needed.
+
+### Containers:
+- .container, .container-{breakpoint}, .container-fluid
+- .container-sm, .container-md, etc.
+
+### Rows and columns:
+- .row, .col, .col-sm-4, etc applies to sm, md, lg, xl, xxl
+- Using .col with .col-md-4, etc.
+- Using col-md-auto, etc.
+- Using .row-cols-auto
+- Using .row with .align-items-start, align-items-center, - align-items-end
+- Using .col with .align-self-start, .align-self-center, .align-self-end
+- Using .row with justify-content-start, justify-content-between, etc.
+- Column breaks with <div class="w-100"></div> or     <div class="w-100 d-none d-md-block"></div>
+- Responsively change item order with .order-*
+
+### Clearfix:
+- .clearfix
+
+### Gutters:
+- Gutters are the padding between your columns
+- eg., row gx-5, .g-* 
+- The container or .container-fluid parent may need to be adjusted if larger gutters are used too to avoid unwanted overflow, using a matching padding utility. An alternative solution is to add a wrapper around the .row with the .overflow-hidden - class:
+- .gy-* classes can be used to control the vertical gutter widths within a row when columns wrap to new lines. Like the horizontal gutters, the vertical gutters can cause some overflow below the .row at the end of a page. If this occurs, you add a -wrapper around .row with the .overflow-hidden class
+- Gutter classes can also be added to row columns: row row-cols-2 row-cols-lg-5 g-2 -g-lg-3
+- The gutters between columns in our predefined grid classes can be removed with .g-0. This removes the negative margins from .row and the horizontal padding from -all immediate children columns.
+- Need an edge-to-edge design? Drop the parent .container or .container-fluid and add .mx-0 to the .row to prevent overflow.
+
+### Margins:
+- ms-auto, ms-md-auto, .me-auto
+
+### Vertical align
+- vertical-align of inline and table elements
+- Choose from .align-baseline, .align-top, .align-middle, .align-bottom, .align-text-bottom, and .align-text-top as needed.
+- To vertically center non-inline content (like <div>s and more), use our flex box utilities.
+
+### Stacking
+- eg., hstack with gap-3
+
+### Vertical separator line
+- <div class="vr"></div>
