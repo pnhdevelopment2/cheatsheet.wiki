@@ -1,3 +1,42 @@
+## Sass with live reload
+
+```
+mkdir my-project
+cd my-project
+npm init -y
+npm install sass --save-dev
+
+create an index.html file
+
+touch src/scss/main.scss, and in it:
+$bg-color: coral;
+body{
+	background-color: $bg-color;
+}
+
+sass --watch src/scss:dist/css
+
+npm install parcel-bundler --save-dev
+
+in index.html, 
+<link rel="stylesheet" href="scss/main.scss" />
+
+In package.json
+"scripts": {
+  "dev": "parcel src/index.html",
+  "build": "parcel build src/index.html"
+},
+
+npm run dev
+Go to http://localhost:xxxx
+```
+ 
+## Using two Bootstrap versions simultaneously
+- https://formden.com/blog/isolate-bootstrap
+
+Downsides of this approach:
+- Bootstrap versions use different grids, so you cannot use both grids on same page
+- The default spacing around elements is different in newer versions of Bootstrap, and making the spacing identical isn't straight-forward
 ## Vertical Text
 ```
 <!DOCTYPE html>
