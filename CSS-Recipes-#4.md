@@ -1,3 +1,79 @@
+## Fullscreen background image
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+	<style>
+body, html {
+  height: 100%;
+  margin: 0;
+
+    /* The image used */
+  background-image: url("https://i.picsum.photos/id/45/1800/1000.jpg?hmac=E2tf8cnPQIqw7JQcd1qzPEqD1A6Znlt2AV6c8e9IgBU");
+
+  /* Full height */
+  height: 100%; 
+
+  /* Center and scale the image nicely */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+
+}
+
+span{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: orangered;
+  color: white;
+  padding:  1rem 2rem;
+  opacity:  0.6;
+}
+
+header{
+	height:  3rem;
+	color: white;
+background: rgb(0,0,0);
+background: linear-gradient(180deg, rgba(0,0,0,0.8421569311318278) 0%, rgba(0,0,0,0.7889356426164216) 16%, rgba(0,0,0,0.7441177154455532) 42%, rgba(0,0,0,0.5732493681066176) 60%, rgba(0,0,0,0.44439782749037116) 85%, rgba(0,0,0,0) 100%);
+}
+
+footer{
+	height:  3rem;
+	color: white;
+background: rgb(0,0,0);
+background: linear-gradient(0deg, rgba(0,0,0,0.8421569311318278) 0%, rgba(0,0,0,0.7889356426164216) 16%, rgba(0,0,0,0.7441177154455532) 42%, rgba(0,0,0,0.5732493681066176) 60%, rgba(0,0,0,0.44439782749037116) 85%, rgba(0,0,0,0) 100%);
+}
+
+
+
+	</style>
+</head>
+<body class="d-flex flex-column h-100">
+	<header class="d-flex align-items-center">
+		<div class="me-auto p-2">Flex item</div>
+  		<div class="p-2">Flex item</div>
+  		<div class="p-2">Flex item</div>
+	</header>
+
+	<span>Hello gorgeous girl</span>
+
+	<footer class="d-flex mt-auto">
+		<div class="me-auto p-2">Flex item</div>
+  		<div class="p-2">Flex item</div>
+  		<div class="p-2">Flex item</div>
+	</footer>
+
+</body>
+</html>
+```
+
 ## Sass with live reload
 
 ```
