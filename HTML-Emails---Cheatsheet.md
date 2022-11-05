@@ -1,3 +1,194 @@
+## Sample HTML Email Template
+
+```
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta name="format-detection" content="telephone=no"> 
+<meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=no;">
+<meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE" />
+<title>Sample Title Goes Here (that will be bookmarked in a user's browser)</title>
+
+<link href='https://fonts.googleapis.com/css?family=Timmana' rel='stylesheet'>
+  <style>
+@font-face {
+   font-family: 'Timmana';
+   font-style: normal;
+   font-weight: 400;
+   src: local('Timmana'), url(https://fonts.gstatic.com/s/timmana/v3/6xKvdShfL9yK-rvpOmzRKV4KQOI.woff2) format('woff2');
+ }
+
+  @media only screen and (max-width: 620px) {
+  .span-2 {
+    max-width: none !important;
+    width: 100% !important;
+  }
+  .span-2 > table {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}
+  </style>
+</head>
+<div style="font-size:0px;line-height:1px;mso-line-height-rule:exactly;display:none;max-width:0px;max-height:0px;opacity:0;overflow:hidden;mso-hide:all;">
+ This is a Sample Preheader of 85-100 Characters
+</div>
+
+<body style="Margin:0;padding:0;color:black;font-family: Timmana, Helvetica, Arial, sans-serif;">
+  
+  <table style="width:100%;Margin:0;padding:0;" cellspacing="0" cellpadding="0" border="0" bgcolor="lightgrey">
+
+    <tr align="center">
+      <td>
+      
+<table style="border-spacing:0;Margin:0;padding:0;width:100%;max-width:600px;" cellspacing="0" cellpadding="0" border="0" bgcolor="skyblue">
+  <tr style="height:7px" bgcolor="DarkTurquoise"><td></td></tr>
+</table>   
+
+<table style="border-spacing:0;Margin:0;padding:0;width:100%;max-width:600px;" cellspacing="0" cellpadding="0" border="0" bgcolor="skyblue">
+  <tr>
+    <td>
+      <img src="https://picsum.photos/1200/150" alt="Company Name - Company Slogan" style="width:100%">
+    </td>
+  </tr>
+</table> 
+
+<table style="border-spacing:0;Margin:0;padding:0;width:100%;max-width:600px;" cellspacing="0" cellpadding="0" border="0" bgcolor="skyblue">
+  <tr>
+    <td style="width:20px"></td>
+    <td>
+      
+      <table style="width:100%;Margin:0;padding:0;" cellspacing="0" cellpadding="0" border="0">
+        
+<tr align="center">
+      <td>
+      <table cellpadding="7"><tr><td></td></tr></table>
+<!--[if (gte mso 9)|(IE)]>
+<table align="left" border="0" cellspacing="0" cellpadding="0" width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+    <![endif]-->
+      <div class="span-2" style="display: inline-block; vertical-align: top; width: 100%; max-width: 260px; text-align:center">
+        <img src="https://picsum.photos/200/300" alt="We’ll Keep You Informed" style="">
+        <table cellpadding="7"><tr><td></td></tr></table>
+      </div>
+      
+    <!--[if (gte mso 9)|(IE)]>
+    </td>
+    <td align="left" valign="top" width="50%">
+    <![endif]-->
+      <div class="span-2" style="display: inline-block; vertical-align: top; width: 100%; max-width: 260px; text-align:left">
+        <h1 style="Margin:0;padding:0">We’ll Keep You Informed</h1>
+        <table cellpadding=""><tr><td></td></tr></table>
+        <p style="Margin:0;margin:0;padding:0;color:black;font-size:18px">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores qui, illo voluptate numquam quisquam quaerat doloremque quasi inventore non, expedita sit eligendi quidem commodi incidunt dolorum atque est, vitae facere.</p>
+        <table cellpadding="7"><tr><td></td></tr></table>
+      </div>
+    <!--[if (gte mso 9)|(IE)]>
+    </td>
+  </tr>
+</table>
+<![endif]-->
+            
+      </td>
+    </tr>
+
+
+           <tr align="center">
+      <td>
+      <table cellpadding="7"><tr><td></td></tr></table>
+<!--[if (gte mso 9)|(IE)]>
+<table align="left" border="0" cellspacing="0" cellpadding="0" width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+    <![endif]-->
+      <div class="span-2" style="display: inline-block; vertical-align: top; width: 100%; max-width: 260px; text-align:center">
+        <img src="https://picsum.photos/200/300" alt="We’re On Your Side" style="">
+        <table cellpadding="7"><tr><td></td></tr></table>
+      </div>
+      
+    <!--[if (gte mso 9)|(IE)]>
+    </td>
+    <td align="center" valign="top" width="50%">
+    <![endif]-->
+      <div class="span-2" style="display: inline-block; vertical-align: top; width: 100%; max-width: 260px; text-align:center">
+        <h1 style="Margin:0;padding:0">We’re On Your Side</h1>
+        <table cellpadding=""><tr><td></td></tr></table>
+        <p style="Margin:0;margin:0;padding:0;color:black;font-size:18px">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores qui, illo voluptate numquam quisquam quaerat doloremque quasi inventore non, expedita sit eligendi quidem commodi incidunt dolorum atque est, vitae facere.</p>
+        <table cellpadding="7"><tr><td></td></tr></table>
+      </div>
+    <!--[if (gte mso 9)|(IE)]>
+    </td>
+  </tr>
+</table>
+<![endif]-->
+            
+      </td>
+    </tr>
+   
+   
+          <tr align="center">
+      <td>
+      <table cellpadding="7"><tr><td></td></tr></table>
+<!--[if (gte mso 9)|(IE)]>
+<table align="left" border="0" cellspacing="0" cellpadding="0" width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+    <![endif]-->
+      <div class="span-2" style="display: inline-block; vertical-align: top; width: 100%; max-width: 260px; text-align:center">
+        <img src="https://picsum.photos/200/300" alt="We’re here for the long haul" style="">
+        <table cellpadding="7"><tr><td></td></tr></table>
+      </div>
+      
+    <!--[if (gte mso 9)|(IE)]>
+    </td>
+    <td align="right" valign="top" width="50%">
+    <![endif]-->
+      <div class="span-2" style="display: inline-block; vertical-align: top; width: 100%; max-width: 260px; text-align:right">
+        <h1 style="Margin:0;padding:0">We’re here for the long haul</h1>
+        <table cellpadding=""><tr><td></td></tr></table>
+        <p style="Margin:0;margin:0;padding:0;color:black;font-size:18px">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores qui, illo voluptate numquam quisquam quaerat doloremque quasi inventore non, expedita sit eligendi quidem commodi incidunt dolorum atque est, vitae facere.</p>
+        <table cellpadding="7"><tr><td></td></tr></table>
+      </div>
+    <!--[if (gte mso 9)|(IE)]>
+    </td>
+  </tr>
+</table>
+<![endif]-->
+            
+      </td>
+    </tr>
+
+
+
+      </table>
+
+    </td>
+    <td style="width:20px"></td>
+  </tr>
+
+</table>
+
+<table style="border-spacing:0;Margin:0;padding:0;width:100%;max-width:600px;" cellspacing="0" cellpadding="0" border="0" bgcolor="skyblue">
+  <tr>
+    <td>
+      <img src="https://picsum.photos/1200/150" alt="Company Name - Company Slogan" style="width:100%">
+    </td>
+  </tr>
+</table> 
+
+<table style="border-spacing:0;Margin:0;padding:0;width:100%;max-width:600px;" cellspacing="0" cellpadding="0" border="0" bgcolor="skyblue">
+  <tr style="height:7px" bgcolor="DarkTurquoise"><td></td></tr>
+</table> 
+      
+      
+      </td>
+    </tr>
+  </table>
+  
+</body>
+</html>
+```
 ## Guidelines for developers:
 - Nest tables for consistent spacing (rather than using adjacent tables). Nesting tables gives a more reliable layout than we could otherwise achieve, especially with email clients like Outlook and Lotus Notes.
 - Create margins and padding by nesting tables within tables (Margins and padding are supported by most email clients, results will be inconsistent, whereas nested tables are the old-school, tried-and-try way)
