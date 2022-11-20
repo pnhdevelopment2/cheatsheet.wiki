@@ -1072,4 +1072,4 @@ a:hover .icon{
 - eg., hstack with gap-3
 
 ### Vertical separator line
-- <div class="vr"></div>
+- ```<div class="vr"></div>```
